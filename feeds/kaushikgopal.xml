@@ -1,5 +1,95 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Fri, 30 Oct 2026 00:00:00 +0000</lastBuildDate><item><title>谷歌圆桌会议：智能体编程的未来（安卓开发者峰会）</title><link>https://kau.sh/ppt/android-dev-summit-agentic-coding/</link><description>&lt;p&gt;在2026年Android开发者峰会上，由Ben Trengrove主持、Google组织的一场专题讨论，探讨了开发者如何使用AI辅助编码、智能体以及开发者工具。&lt;/p&gt;&lt;p&gt;我们讨论了交付速度与生产力、软件生命周期中的瓶颈、代码审查、部署安全性、遗留系统现代化、CI基础设施以及AI的成本。&lt;/p&gt;</description><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate></item><item><title>成为真正AI原生软件公司意味着什么</title><link>https://kau.sh/blog/ai-native-company/</link><description>&lt;p&gt;每个人都说他们正在以AI原生的方式重建公司。但这意味着什么呢？&lt;/p&gt;
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Mon, 30 Nov 2026 00:11:30 +0000</lastBuildDate><item><title>在Alfred 6中重建Raycast的最佳功能（无需订阅）</title><link>https://kau.sh/blog/alfred-again-with-ai/</link><description>&lt;p&gt;我长期以来一直是 &lt;a href="https://www.alfredapp.com/"&gt;Alfred&lt;/a&gt; 应用的
+&lt;a href="https://www.alfredapp.com/shop/"&gt;Mega Supporter&lt;/a&gt;，但最近转投了
+&lt;a href="https://www.raycast.com/"&gt;Raycast&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;并不是 Alfred 缺少功能；他们有
+&lt;a href="https://www.alfredapp.com/workflows/"&gt;Workflows&lt;/a&gt;，基本上可以让你
+自定义 Mac 上的任何东西。但它需要 AppleScript 级别的编程，
+总是让人觉得繁琐。&lt;/p&gt;&lt;p&gt;而 Raycast 则打造了一套出色的用户体验，让你在使用过程中
+逐步自定义和调整。感觉就像你在使用时速度和
+效率都在不断提升。内置功能集也相当不错，需要自定义的地方
+通过扩展超级简单。&lt;/p&gt;&lt;h2&gt;
+订阅定价
+&lt;a href="https://kau.sh/feed.xml#subscription-pricing"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;但 AI 改变了很多……我现在可以在 Alfred 中重建&lt;em&gt;几乎&lt;/em&gt;所有东西，
+只需要一个 agent 提示词。更重要的是，Alfred 的 Mega Supporter 许可证
+是一次性购买，附带终身支持。我基本上免费获得了一切，
+无需软件订阅。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;我很乐意付费购买有用的软件，Raycast 当然是其中之一。但有了
+AI，我实在看不出依赖订阅定价的软件公司
+未来如何生存 😕——尤其是面对像 Alfred 这样
+一次性定价的替代品。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:2"&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;为了安抚我对这一切的复杂感受，我尽了自己的一份力，从 Mega
+→ &lt;a href="https://www.alfredapp.com/shop/legendary/"&gt;Legendary&lt;/a&gt; 支持（也就是
+多掏几欧元支持构建 Alfred 的两人
+团队）。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:3"&gt;3&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;h2&gt;
+Alfred 自定义
+&lt;a href="https://kau.sh/feed.xml#alfred-customizations"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;以下是我在 Alfred 宣布
+&lt;a href="https://www.alfredapp.com/whats-new/"&gt;V6&lt;/a&gt; 后自定义的一些东西。大部分是我在过去两天里
+用手机构建的，在日常生活中测试了 Gemini Neon 的能力：&lt;/p&gt;&lt;h2&gt;
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/world-time"&gt;世界时间&lt;/a&gt;
+&lt;a href="https://kau.sh/feed.xml#world-time"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;Raycast 的内置计算器是一件艺术品，我经常用它来查看
+其他时区的时间。&lt;/p&gt;&lt;p&gt;Alfred 有很多现有的工作流可以显示不同时区的时间，但
+你必须事先选好，而且它显示的是默认结果列表。我想要
+&lt;strong&gt;更加&lt;/strong&gt;灵活的方式，Raycast 风格的。所以我让 Gemini 从零开始
+构建一个。&lt;/p&gt;&lt;p&gt;现在如果我要给印度的家人打电话，想确认不是
+半夜，我只需输入“now in Chennai”。还有一个有用的 emoji
+显示一天中的时间段：&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/world-clock-now-in-chennai.mp4" type="video/mp4"/&gt;
+您的浏览器不支持HTML5视频。请&lt;a href="https://kau.sh/world-clock-now-in-chennai.mp4"&gt;下载&lt;/a&gt;视频观看。
+&lt;/video&gt;&lt;p&gt;我还可以对它们进行日期计算，所以如果我想和柏林的联合主持人安排时间聊天，我会输入“now in Berlin +8hours +2days”：&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/world-clock-now-in-berlin.mp4" type="video/mp4"/&gt;
+您的浏览器不支持HTML5视频。请&lt;a href="https://kau.sh/world-clock-now-in-berlin.mp4"&gt;下载&lt;/a&gt;视频观看。
+&lt;/video&gt;&lt;p&gt;你当然可以设置多个固定时区，并通过白天/正午/夜晚的表情符号指示器查看时间：&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/world-clock-now.mp4" type="video/mp4"/&gt;
+您的浏览器不支持HTML5视频。请&lt;a href="https://kau.sh/world-clock-now.mp4"&gt;下载&lt;/a&gt;视频观看。
+&lt;/video&gt;&lt;p&gt;它可离线使用，覆盖12,900多个城市、昵称、机场代码（&lt;code&gt;now in jfk&lt;/code&gt;）和时区代码。&lt;/p&gt;&lt;h3&gt;
+几个其他实用技巧：
+&lt;a href="https://kau.sh/feed.xml#a-few-other-handy-tricks"&gt;###&lt;/a&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;now 5pm ldn in sf&lt;/code&gt; - 将伦敦下午5点转换为旧金山时间&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;now diff sf to chennai&lt;/code&gt; - 如果你只想查看两个地点之间的时差&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;⌘ ↩&lt;/code&gt; - 仅将时间复制到剪贴板&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;⌥ ↩&lt;/code&gt; - 复制ISO 8601时间戳&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;⌃ ↩&lt;/code&gt; - 复制Unix时间戳&lt;/li&gt;
+&lt;/ul&gt;&lt;h2&gt;
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/media-optimize-convert"&gt;媒体优化与转换&lt;/a&gt;
+&lt;a href="https://kau.sh/feed.xml#media-optimize--convert"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;我使用了一个第三方Raycast
+&lt;a href="https://www.raycast.com/HelloImSteven/sips"&gt;扩展&lt;/a&gt;来优化和转换图像和视频，特别是用于博客和播客。我为Alfred构建了类似的功能。&lt;/p&gt;&lt;p&gt;Alfred有
+&lt;a href="https://www.alfredapp.com/help/features/universal-actions/"&gt;通用操作&lt;/a&gt;
+这是一个极其强大的插件系统。可以把它想象成对任何类型的数据选择编写迷你转换扩展。你可以构建工作流并将它们注册为自定义转换。所以我让Gemini制作了一个包含两个转换的工作流：“优化”和“转换”。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/media-convert.mp4" type="video/mp4"/&gt;
+您的浏览器不支持HTML5视频。请&lt;a href="https://kau.sh/media-convert.mp4"&gt;下载&lt;/a&gt;视频观看。
+&lt;/video&gt;&lt;p&gt;现在每当我选中视频或图像时，我都可以调出Alfred的通用操作，快速优化它们（它会尝试尽可能好地压缩，做出正确的处理）或将它们转换为其他格式（如你从上面的演示中看到的，功能要强大得多）。&lt;/p&gt;&lt;p&gt;它可以检测你本地已安装的工具（&lt;code&gt;sips&lt;/code&gt;、&lt;code&gt;cwebp&lt;/code&gt;、&lt;code&gt;ffmpeg&lt;/code&gt;、&lt;code&gt;oxipng&lt;/code&gt;、ImageMagick），提示缺少哪些工具，并能通过 Finder 智能地优化或转换图片和视频；当你想自定义格式或质量时，还会提供完整的 Alfred 6 界面。&lt;/p&gt;&lt;h2&gt;
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/emoji-search"&gt;Emoji 搜索&lt;/a&gt;
+&lt;a href="https://kau.sh/feed.xml#emoji-search"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;我很喜欢 Raycast 的“AI”可搜索 emoji。有几个 Alfred 工作流也支持 emoji 搜索，但都不像 Raycast 那样好用，于是我 fork 了一个&lt;a href="https://github.com/iAli/emoji-search-workflow"&gt;现有工作流&lt;/a&gt;，专门打造了一个我喜欢的版本。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/emoji-search.mp4" type="video/mp4"/&gt;
+你的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/emoji-search.mp4"&gt;下载&lt;/a&gt;视频。
+&lt;/video&gt;&lt;p&gt;我在每次调用时都跳过了 AI，改用预构建的标签列表，让搜索保持快速。我还希望能同时搜索 Unicode 字符和 emoji，所以也把这些加了进去！&lt;/p&gt;&lt;h2&gt;
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/app-uninstaller"&gt;应用卸载器&lt;/a&gt;
+&lt;a href="https://kau.sh/feed.xml#app-uninstaller"&gt;##&lt;/a&gt;
+&lt;/h2&gt;&lt;p&gt;我喜欢 Raycast 的卸载器，因为它会删除&lt;em&gt;所有&lt;/em&gt;残留文件，包括 plist、缓存、容器、启动代理和扩展。其他 Alfred 画廊里的卸载器要么不知为何漏掉了这些，要么需要你安装第三方应用。我自己做了一个！&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/uninstall.mp4" type="video/mp4"/&gt;
+你的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/uninstall.mp4"&gt;下载&lt;/a&gt;视频。
+&lt;/video&gt;&lt;p&gt;这个工作流还让我有机会试用 Alfred V6 的新功能“Alfred UI”：它会列出你的应用，并在选中时预览所有将被删除的关联文件及其大小。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;说实话，我在业余时间还做了很多其他自定义工作流。这些只是我抽时间写下来的少数几个。&lt;/p&gt;&lt;svg&gt;&lt;circle&gt;&lt;/circle&gt;&lt;path&gt;&lt;/path&gt;&lt;path&gt;&lt;/path&gt;&lt;/svg&gt;
+
+
+在我的 GitHub 上找到这些工作流&lt;ul&gt;
+&lt;li&gt;所有内容都在我的
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows"&gt;alfred-workflows 仓库&lt;/a&gt;中开源。&lt;/li&gt;
+&lt;li&gt;正在将其中一些上架到官方 Alfred Gallery。&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Raycast 中的无限剪贴板历史记录和偏好设置同步等关键功能，不订阅就无法使用。&lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;我有一篇即将发布的文章：“软件中间层正在变薄。”&lt;a href="https://kau.sh/feed.xml#fnref:2"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;至少从 2016 年起，我就一直是 Alfred 的 Mega Supporter，这太疯狂了。大概是我使用时间最长的付费应用。&lt;a href="https://kau.sh/feed.xml#fnref:3"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description><pubDate>Mon, 30 Nov 2026 00:11:30 +0000</pubDate></item><item><title>谷歌圆桌会议：智能体编程的未来（安卓开发者峰会）</title><link>https://kau.sh/ppt/android-dev-summit-agentic-coding/</link><description>&lt;p&gt;在2026年Android开发者峰会上，由Ben Trengrove主持、Google组织的一场专题讨论，探讨了开发者如何使用AI辅助编码、智能体以及开发者工具。&lt;/p&gt;&lt;p&gt;我们讨论了交付速度与生产力、软件生命周期中的瓶颈、代码审查、部署安全性、遗留系统现代化、CI基础设施以及AI的成本。&lt;/p&gt;</description><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate></item><item><title>成为真正AI原生软件公司意味着什么</title><link>https://kau.sh/blog/ai-native-company/</link><description>&lt;p&gt;每个人都说他们正在以AI原生的方式重建公司。但这意味着什么呢？&lt;/p&gt;
 &lt;p&gt;大多数公司会观察现有员工的工作内容，然后尝试用AI将其自动化。这并非真正的AI原生。这只是在浅尝辄止。一个真正的AI原生公司会重新思考每一个角色，并打破角色之间的壁垒。&lt;/p&gt;
 &lt;p&gt;没有人能完全预测这一切，但这里是我的草图。这并不详尽，但希望能激发一些灵感：&lt;/p&gt;
 更多 
@@ -269,206 +359,4 @@ OpenRouter 宕机而卡住。检查器看到“进行中”，但如果会话
 &lt;p&gt;人们理所当然地喜爱并推崇 JetBrains Mono。他们一直问我为什么不引用或提及它。我很高兴 JetBrains Mono 存在，但我发现它是一种“单调”的字体——这并不总是坏事。当你看到 Recursive 时，它会让你眼前一亮。 &lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-</description><pubDate>Tue, 16 Jun 2026 07:00:00 +0000</pubDate></item><item><title>OpenCode 高级用户技巧</title><link>https://kau.sh/blog/opencode-power-user-tips/</link><description>&lt;p&gt;在这篇文章中，我想聊聊一些关于 OpenCode 的高级用户技巧——它是一个
-&lt;a href="https://github.com/anomalyco/opencode"&gt;开源&lt;/a&gt;、模型无关的 agent 框架，
-值得更多人使用。希望其中一些高级用例能说服你尝试一下
-&lt;a href="https://opencode.ai/"&gt;OpenCode&lt;/a&gt;（以及
-&lt;a href="https://openchamber.dev/"&gt;OpenChamber&lt;/a&gt;）。&lt;/p&gt;
-&lt;div dir="auto"&gt;
-&lt;svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;circle cx="12" cy="12" r="10"&gt;&lt;/circle&gt;&lt;path d="M12 16v-4"&gt;&lt;/path&gt;&lt;path d="M12 8h.01"&gt;&lt;/path&gt;&lt;/svg&gt;
-
-
-仅限中高级技巧
-
-&lt;/div&gt;
-&lt;p&gt;我在这篇文章中特意选择讨论一些高级技巧。如果你
-从未使用过 agent 框架，或者想学习如何使用
-OpenCode，这篇文章可能会有帮助，但读者请注意。&lt;/p&gt;
-&lt;h2 id="unleash-the-leader-key"&gt;
-释放 &lt;code&gt;leader&lt;/code&gt; 键的威力
-&lt;a href="https://kau.sh/feed.xml#unleash-the-leader-key"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;虽然 &lt;code&gt;⌃p&lt;/code&gt;（Ctrl + P）会列出所有可能的命令（这很有帮助），
-但 OpenCode 有一个“leader”键的概念（默认为 &lt;code&gt;⌃x&lt;/code&gt;）。leader
-键让你可以更快地执行有针对性的实用命令，而且
-预设了一系列有用的命令&lt;sup id="fnref:1"&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;。&lt;/p&gt;
-&lt;figure&gt;
-&lt;div align="center"&gt;
-&lt;img alt="ctrl-p shows all commands" referrerpolicy="no-referrer" src="https://kau.sh/0-ctrlp.webp"/&gt;
-&lt;figcaption&gt;
-ctrl-p 显示所有命令。注意 leader 键绑定到了其中一些命令上
-&lt;/figcaption&gt;
-&lt;/div&gt;
-&lt;/figure&gt;
-&lt;h2 id="manage-multiple-sessions---leader-l"&gt;
-管理多个会话 - &lt;code&gt;leader l&lt;/code&gt;
-&lt;a href="https://kau.sh/feed.xml#manage-multiple-sessions---leader-l"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;人们会借助整个终端和额外的工具来在多个 agent
-会话之间切换。&lt;/p&gt;&lt;p&gt;我也有一个&lt;a href="https://x.com/kaushikgopal/status/2032181317442682977"&gt;过度定制&lt;/a&gt;的 tmux 设置，看起来像这样：&lt;/p&gt;
-&lt;figure&gt;
-&lt;div align="center"&gt;
-&lt;img alt="Before: agent session listing via tmux" referrerpolicy="no-referrer" src="https://kau.sh/2-tmuxbefore.webp"/&gt;
-&lt;figcaption&gt;
-之前：通过 tmux 查看 agent 会话列表
-&lt;/figcaption&gt;
-&lt;/div&gt;
-&lt;/figure&gt;
-&lt;p&gt;OpenCode 简化了这一切。只需按下 &lt;code&gt;leader + l&lt;/code&gt; 即可查看当前会话，并且可以从列表中选择并立即切换到该会话。&lt;/p&gt;
-&lt;figure&gt;
-&lt;div align="center"&gt;
-&lt;img alt="After: leader-l allows quick session switching" referrerpolicy="no-referrer" src="https://kau.sh/1-leaderl.webp"/&gt;
-&lt;figcaption&gt;
-之后：leader-l 支持快速切换会话
-&lt;/figcaption&gt;
-&lt;/div&gt;
-&lt;/figure&gt;
-&lt;p&gt;能够在此视图中快速重命名会话对我来说简直是天赐之物，也是让我保持条理的关键。&lt;/p&gt;
-&lt;div dir="auto"&gt;
-&lt;svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"&gt;&lt;/path&gt;&lt;/svg&gt;
-
-
-会话目录过滤
-
-&lt;/div&gt;
-&lt;p&gt;启动 &lt;code&gt;opencode&lt;/code&gt; 时可以传递 &lt;code&gt;--dir .&lt;/code&gt; 标志，默认情况下它会将会话列表过滤为仅显示当前工作区/目录。你也可以不传递该标志，会话列表将显示&lt;em&gt;所有&lt;/em&gt;会话。&lt;/p&gt;
-&lt;h2 id="fork-or-branch-sessions-fork"&gt;
-Fork（或 Branch）会话 &lt;code&gt;/fork&lt;/code&gt;
-&lt;a href="https://kau.sh/feed.xml#fork-or-branch-sessions-fork"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;Fork 操作会基于你当前所在的会话生成一个新的会话。你分支到一个独立的对话中，而主 agent 会继续处理你之前交给它的任务。&lt;/p&gt;
-&lt;p&gt;我非常喜欢这个功能，甚至在大多数工具链提供该功能之前，我就已经用 tmux &lt;a href="https://kau.sh/blog/agent-forking/"&gt;拼凑了自己的版本&lt;/a&gt;。&lt;/p&gt;
-&lt;p&gt;Claude Code、Codex 和其他工具链已经赶上并支持了这一功能。但 OpenCode 的用户体验是最流畅的。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
-&lt;source src="https://kau.sh/3-forking.mp4" type="video/mp4"/&gt;
-您的浏览器不支持HTML5视频。请改为&lt;a href="https://kau.sh/3-forking.mp4"&gt;下载&lt;/a&gt;视频。
-&lt;/video&gt;
-&lt;p&gt;你只需在聊天中输入&lt;code&gt;/fork&lt;/code&gt;。它会让你选择从当前聊天或从消息中的先前位置分叉。然后你可以直接从列表界面重命名分叉的会话，并来回切换。轻松的会话切换在这里又派上了用场。&lt;/p&gt;
-&lt;h2 id="going-back-in-a-conversation---leader-g"&gt;
-回到对话中的先前位置 - &lt;code&gt;leader g&lt;/code&gt;
-&lt;a href="https://kau.sh/feed.xml#going-back-in-a-conversation---leader-g"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;需要倒回同一对话中更早的点？在OpenCode中，没有按两次esc的麻烦操作。按下leader g会显示时间线，你可以立即还原对话、从该处派生新会话，或者直接复制消息文本。&lt;/p&gt;
-&lt;video controls="controls" loop="loop" width="100%"&gt;
-&lt;source src="https://kau.sh/4-gotomessage.mp4" type="video/mp4"/&gt;
-您的浏览器不支持HTML5视频。请改为&lt;a href="https://kau.sh/4-gotomessage.mp4"&gt;下载&lt;/a&gt;视频。
-&lt;/video&gt;
-&lt;h2 id="model-switching---leader-m"&gt;
-模型切换 - &lt;code&gt;leader m&lt;/code&gt;
-&lt;a href="https://kau.sh/feed.xml#model-switching---leader-m"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;这大概是我很难从OpenCode切换走的主要原因之一。只需按&lt;code&gt;leader m&lt;/code&gt;&lt;sup id="fnref:2"&gt;&lt;a href="https://kau.sh/feed.xml#fn:2"&gt;2&lt;/a&gt;&lt;/sup&gt;，我就能在GPT-5.5、Kimi K2.6和Opus之间来回切换。&lt;/p&gt;
-&lt;div dir="auto"&gt;
-&lt;svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"&gt;&lt;/path&gt;&lt;/svg&gt;
-
-
-更改模型和推理方式
-
-&lt;/div&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;leader&lt;/code&gt; + &lt;code&gt;m&lt;/code&gt; 可即时切换模型。&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;ctrl+t&lt;/code&gt; 可更改推理类型。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;我预见未来我们将能在本地运行更小的模型。OpenCode 也可以指向你本机正在运行的 ollama 模型。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://kau.sh/tags/ai-model-choice/"&gt;点击这里&lt;/a&gt; 如果你对我的模型选择感兴趣。&lt;/p&gt;
-&lt;h2 id="lsp-support"&gt;
-LSP 支持
-&lt;a href="https://kau.sh/feed.xml#lsp-support"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;并非所有人都知道，OpenCode 内置了 LSP 服务器。这意味着 OpenCode 中的编码智能体能够更好地理解如何驾驭不同编程语言。你会发现文件搜索和 grep 操作更少了。&lt;/p&gt;
-&lt;p&gt;Anthropic 甚至推荐&lt;a href="https://claude.com/blog/how-claude-code-works-in-large-codebases-best-practices-and-where-to-start"&gt;LSP 服务器集成&lt;/a&gt;，这是在大型代码库中让工具运行良好的高级做法。&lt;/p&gt;
-&lt;p&gt;OpenCode 免费提供了其中大部分功能。&lt;/p&gt;
-&lt;h2 id="custom-agents"&gt;
-自定义智能体
-&lt;a href="https://kau.sh/feed.xml#custom-agents"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;我信赖 OpenCode 的另一个原因：按 &lt;code&gt;tab&lt;/code&gt; 键可循环切换自定义智能体。以下是我经常使用的几个：&lt;/p&gt;&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;red-team&lt;/strong&gt; — 以独立的对抗性视角，与实现者不同的方式思考，并寻找失败模式。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ghostwriter&lt;/strong&gt; — 以不太AI腔的语气起草消息和帖子。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;brainstormer&lt;/strong&gt; — 自定义代理，专门调整来帮助我进行观点、计划等的头脑风暴。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;pr-reviewer&lt;/strong&gt; — 严格审查者，忽略过往对话，以全新视角审查。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;kimi-coder&lt;/strong&gt; — 受Kimi约束的编码代理：快速、廉价的实现。&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;agent-kombat&lt;/strong&gt; — 参见我的 &lt;a href="https://kau.sh/blog/agent-kombat/"&gt;agent-kombat&lt;/a&gt; 文章。我已将它接入自定义代理以便快速使用。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;div dir="auto"&gt;
-&lt;svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"&gt;&lt;/path&gt;&lt;/svg&gt;
-
-
-查看子代理工作
-
-&lt;/div&gt;
-&lt;p&gt;当代理将工作扇出给子代理时，&lt;code&gt;leader&lt;/code&gt; + &lt;code&gt;down&lt;/code&gt; 会调出子代理视图，以便你观察它们的工作。&lt;/p&gt;
-&lt;h2 id="headless-mode"&gt;
-无头模式
-&lt;a href="https://kau.sh/feed.xml#headless-mode"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;与其他工具类似，你可以使用OpenCode进行脚本编写和一次性审查：&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;opencode --prompt "Review the code in src/auth.ts" --output review.md
-&lt;/code&gt;&lt;/pre&gt;&lt;h1 id="enter-openchamber"&gt;
-进入OpenChamber
-&lt;a href="https://kau.sh/feed.xml#enter-openchamber"&gt;#&lt;/a&gt;
-&lt;/h1&gt;
-&lt;p&gt;到目前为止，我主要是在TUI的背景下谈论功能。我的好朋友YY最近向我介绍了OpenChamber，它为我改变了很多。&lt;/p&gt;&lt;p&gt;OpenChamber 是 OpenCode 的一个 GUI 封装。顺便说一句，OpenCode 本身已经有网页客户端了。但 OpenChamber 还附带了许多很棒的附加功能。&lt;/p&gt;
-&lt;figure&gt;
-&lt;div align="center"&gt;
-&lt;img alt="OpenChamber: a super nice GUI over your running OpenCode server" referrerpolicy="no-referrer" src="https://kau.sh/6-openchamber.webp"/&gt;
-&lt;figcaption&gt;
-OpenChamber：一个运行在 OpenCode 服务器之上的超赞 GUI
-&lt;/figcaption&gt;
-&lt;/div&gt;
-&lt;/figure&gt;
-&lt;p&gt;但关键点在于，它使用的是你同一个 OpenCode 服务器。在
-&lt;a href="https://kau.sh/blog/opencode-openclaw/"&gt;上一篇文章&lt;/a&gt;中，我深入探讨了 OpenCode 的服务器-客户端架构：你将 OpenCode 作为&lt;em&gt;服务器&lt;/em&gt;运行，然后连接多个&lt;em&gt;客户端&lt;/em&gt;到它上面。&lt;/p&gt;
-&lt;p&gt;客户端可以是终端标签页、你的手机、桌面端或浏览器——每一个都是指向同一台服务器、完全同步的独立会话。OpenChamber 只是另一个客户端，但拥有超级强大的 GUI。&lt;/p&gt;
-&lt;h2 id="free-remote-control-from-your-phone"&gt;
-用手机免费远程控制
-&lt;a href="https://kau.sh/feed.xml#free-remote-control-from-your-phone"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;这个功能火遍了全世界；尤其是 Codex 推出它们的实现之后。&lt;/p&gt;
-&lt;p&gt;OpenChamber 以超级出色的用户体验，免费为你提供这个功能。&lt;/p&gt;
-&lt;figure&gt;
-&lt;div align="center"&gt;
-&lt;img alt="OpenChamber gives you remote control for free" referrerpolicy="no-referrer" src="https://kau.sh/5-remotecontrol.webp"/&gt;
-&lt;figcaption&gt;
-OpenChamber 免费提供远程控制功能
-&lt;/figcaption&gt;
-&lt;/div&gt;
-&lt;/figure&gt;
-&lt;p&gt;一键点击，内部会使用 &lt;code&gt;cloudflared&lt;/code&gt; 或 &lt;code&gt;ngrok&lt;/code&gt;，就能打开一条安全&lt;sup id="fnref:3"&gt;&lt;a href="https://kau.sh/feed.xml#fn:3"&gt;3&lt;/a&gt;&lt;/sup&gt;隧道，让你可以将手机或其他客户端连接上来。这样，你的手机就能像在电脑上一样，精确地控制 OpenChamber，进而控制 OpenCode。&lt;/p&gt;
-&lt;p&gt;这一点以前用 OpenCode 配合 tailscale 也能实现（正如我在上一篇文章中提到的），但 OpenChamber 的用户体验和安全隧道方案让整个过程变得流畅自如。&lt;/p&gt;
-&lt;p&gt;现在，我出门时几乎再也不带工作笔记本电脑了。只需要对着手机说话，外加一个打开着 OpenChamber 的浏览器标签页就行了。&lt;/p&gt;
-&lt;h3 id="multi-run"&gt;
-多运行
-&lt;a href="https://kau.sh/feed.xml#multi-run"&gt;###&lt;/a&gt;
-&lt;/h3&gt;&lt;p&gt;我依赖的另一个 OpenChamber 功能是多模型运行（multi-run）。你有一个提示词，想同时在多个模型上尝试。我认为 Cursor 是第一个引入这个功能的。OpenChamber 为此提供了一个非常出色的界面。我就是这样来试用 Opus 4.8 并更新我的&lt;a href="https://kau.sh/blog/ai-model-choices-2026-06/"&gt;模型选择&lt;/a&gt;的。&lt;/p&gt;
-&lt;h1 id="tip-on-syncing-opencode-and-openchamber"&gt;
-关于同步 OpenCode 和 OpenChamber 的提示
-&lt;a href="https://kau.sh/feed.xml#tip-on-syncing-opencode-and-openchamber"&gt;#&lt;/a&gt;
-&lt;/h1&gt;
-&lt;p&gt;只有一个注意事项需要了解。OpenChamber 默认会探测 &lt;code&gt;127.0.0.1:4096&lt;/code&gt;，寻找正在运行的 OpenCode 服务器。如果在那里没有找到 OpenCode 服务器，它就会静默地启动自己的服务器。&lt;/p&gt;
-&lt;p&gt;所以，如果你真的想让所有会话保持同步，你应该先在 &lt;code&gt;4096&lt;/code&gt; 端口启动 OpenCode 服务器，&lt;em&gt;然后&lt;/em&gt;再正常打开 OpenChamber，它就会连接到你已经启动的那一个。&lt;/p&gt;
-&lt;p&gt;我现在有一个方便的 shell 别名，可以像这样在后台启动 OpenCode 服务器：&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;# start opencode server in the background on port 4096
-abbr -a -- ocs "nohup opencode serve --port 4096 &amp;gt;/tmp/opencode.log 2&amp;gt;&amp;amp;1 &amp;amp;"
-
-# attach a new opencode TUI instance to above
-abbr -a -- oca "opencode attach http://127.0.0.1:4096" # --dir .
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;如果你没有及时看到这个提示，并且需要终止之前的 OpenCode 服务器实例，我建议使用方便的 &lt;a href="https://github.com/dalance/procs"&gt;procs&lt;/a&gt; 命令行工具。&lt;/p&gt;&lt;pre tabindex="0"&gt;&lt;code&gt;
-# 显示 opencode 服务器及其运行的端口
-procs -i TcpPort opencode
-
-# 这是 fish shell 的一个便利特性，它能正确解析输出并将其传递给 kill 命令
-kill (procs opencode --only pid --no-header)
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;OpenCode 和 OpenChamber 都远不止这些，但这是我日常最常用的部分。最让我印象深刻的是单服务器、多客户端的设置——运行一个 OpenCode 服务器，然后让所有客户端都指向它：TUI、OpenChamber、你的手机。这里有用的东西尽管拿去用，如果你有什么我还没意识到的技巧，也欢迎告诉我。&lt;/p&gt;
-&lt;hr/&gt;
-&lt;ol&gt;
-&lt;li id="fn:1"&gt;
-&lt;p&gt;你还可以绑定没有预定义按键的命令。例如，我将“退出应用”命令绑定到 &lt;code&gt;⌃x + q&lt;/code&gt;，这样就能快速退出 OpenCode。 &lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id="fn:2"&gt;
-&lt;p&gt;是的，是的，你可能会破坏你的提示词/KV 缓存，但无论如何你都不该有长时间运行的对话。 &lt;a href="https://kau.sh/feed.xml#fnref:2"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;li id="fn:3"&gt;
-&lt;p&gt;一次性 + TTL + 可撤销的连接链接 &lt;a href="https://kau.sh/feed.xml#fnref:3"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-</description><pubDate>Wed, 03 Jun 2026 16:00:00 +0000</pubDate></item></channel></rss>
+</description><pubDate>Tue, 16 Jun 2026 07:00:00 +0000</pubDate></item></channel></rss>
