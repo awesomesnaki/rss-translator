@@ -45,13 +45,40 @@ Alfred 自定义
 &lt;/video&gt;&lt;p&gt;它可离线使用，覆盖12,900多个城市、昵称、机场代码（&lt;code&gt;now in jfk&lt;/code&gt;）和时区代码。&lt;/p&gt;&lt;h3&gt;
 几个其他实用技巧：
 &lt;a href="https://kau.sh/feed.xml#a-few-other-handy-tricks"&gt;###&lt;/a&gt;
-&lt;/h3&gt;&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;now 5pm ldn in sf&lt;/code&gt; - 将伦敦下午5点转换为旧金山时间&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;now diff sf to chennai&lt;/code&gt; - 如果你只想查看两个地点之间的时差&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;⌘ ↩&lt;/code&gt; - 仅将时间复制到剪贴板&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;⌥ ↩&lt;/code&gt; - 复制ISO 8601时间戳&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;⌃ ↩&lt;/code&gt; - 复制Unix时间戳&lt;/li&gt;
-&lt;/ul&gt;&lt;h2&gt;
+&lt;/h3&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;命令&lt;/th&gt;
+&lt;th&gt;功能说明&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;now&lt;/strong&gt; 5pm ldn in sf&lt;/td&gt;
+&lt;td&gt;伦敦下午5点对应旧金山时间&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;now&lt;/strong&gt; diff sf to chennai&lt;/td&gt;
+&lt;td&gt;两地之间的时区差异&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;now&lt;/strong&gt; 1700000000 in tokyo&lt;/td&gt;
+&lt;td&gt;解析Unix时间戳（秒/毫秒）及ISO8601时间戳&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;⌘ ↩&lt;/td&gt;
+&lt;td&gt;仅复制时间到剪贴板&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;⌥ ↩&lt;/td&gt;
+&lt;td&gt;复制ISO8601格式时间戳&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;⌃ ↩&lt;/td&gt;
+&lt;td&gt;复制Unix时间戳&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;&lt;h2&gt;
 &lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/media-optimize-convert"&gt;媒体优化与转换&lt;/a&gt;
 &lt;a href="https://kau.sh/feed.xml#media-optimize--convert"&gt;##&lt;/a&gt;
 &lt;/h2&gt;&lt;p&gt;我使用了一个第三方Raycast
@@ -60,25 +87,48 @@ Alfred 自定义
 这是一个极其强大的插件系统。可以把它想象成对任何类型的数据选择编写迷你转换扩展。你可以构建工作流并将它们注册为自定义转换。所以我让Gemini制作了一个包含两个转换的工作流：“优化”和“转换”。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
 &lt;source src="https://kau.sh/media-convert.mp4" type="video/mp4"/&gt;
 您的浏览器不支持HTML5视频。请&lt;a href="https://kau.sh/media-convert.mp4"&gt;下载&lt;/a&gt;视频观看。
-&lt;/video&gt;&lt;p&gt;现在每当我选中视频或图像时，我都可以调出Alfred的通用操作，快速优化它们（它会尝试尽可能好地压缩，做出正确的处理）或将它们转换为其他格式（如你从上面的演示中看到的，功能要强大得多）。&lt;/p&gt;&lt;p&gt;它可以检测你本地已安装的工具（&lt;code&gt;sips&lt;/code&gt;、&lt;code&gt;cwebp&lt;/code&gt;、&lt;code&gt;ffmpeg&lt;/code&gt;、&lt;code&gt;oxipng&lt;/code&gt;、ImageMagick），提示缺少哪些工具，并能通过 Finder 智能地优化或转换图片和视频；当你想自定义格式或质量时，还会提供完整的 Alfred 6 界面。&lt;/p&gt;&lt;h2&gt;
+&lt;/video&gt;&lt;p&gt;现在每当我选中视频或图像时，我都可以调出Alfred的通用操作，快速优化它们（它会尝试尽可能好地压缩，做出正确的处理）或将它们转换为其他格式（如你从上面的演示中看到的，功能要强大得多）。&lt;/p&gt;&lt;h3&gt;
+一些说明：
+&lt;a href="https://kau.sh/feed.xml#some-notes"&gt;###&lt;/a&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;它是非破坏性的（在原文件旁边保存副本，并跳过无法压缩的文件）&lt;/li&gt;
+&lt;li&gt;它会根据你选择的是图片还是视频，自动筛选目标格式&lt;/li&gt;
+&lt;li&gt;按 &lt;code&gt;⌘P&lt;/code&gt; 可在保存前预览压缩后的大小。&lt;/li&gt;
+&lt;li&gt;它会检测你本地已安装的工具（&lt;code&gt;sips&lt;/code&gt;、&lt;code&gt;cwebp&lt;/code&gt;、&lt;code&gt;ffmpeg&lt;/code&gt;、&lt;code&gt;oxipng&lt;/code&gt;、ImageMagick），并告诉你缺少哪些。&lt;/li&gt;
+&lt;/ul&gt;&lt;h2&gt;
 &lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/emoji-search"&gt;Emoji 搜索&lt;/a&gt;
 &lt;a href="https://kau.sh/feed.xml#emoji-search"&gt;##&lt;/a&gt;
 &lt;/h2&gt;&lt;p&gt;我很喜欢 Raycast 的“AI”可搜索 emoji。有几个 Alfred 工作流也支持 emoji 搜索，但都不像 Raycast 那样好用，于是我 fork 了一个&lt;a href="https://github.com/iAli/emoji-search-workflow"&gt;现有工作流&lt;/a&gt;，专门打造了一个我喜欢的版本。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
 &lt;source src="https://kau.sh/emoji-search.mp4" type="video/mp4"/&gt;
 你的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/emoji-search.mp4"&gt;下载&lt;/a&gt;视频。
-&lt;/video&gt;&lt;p&gt;我在每次调用时都跳过了 AI，改用预构建的标签列表，让搜索保持快速。我还希望能同时搜索 Unicode 字符和 emoji，所以也把这些加了进去！&lt;/p&gt;&lt;h2&gt;
+&lt;/video&gt;&lt;h3&gt;
+一些说明：
+&lt;a href="https://kau.sh/feed.xml#some-notes-1"&gt;###&lt;/a&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;我在每次调用中都跳过了 AI，改用了一个预构建的离线索引，包含 4,553 个条目，因此搜索始终保持即时响应。&lt;/li&gt;
+&lt;li&gt;你可以同时搜索 Unicode 字符和表情符号（按标签如 &lt;code&gt;arrow&lt;/code&gt; 或按码点如 &lt;code&gt;U+017E&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;你甚至可以自定义并添加自己的标签，用于未来的索引&lt;/li&gt;
+&lt;/ul&gt;&lt;h2&gt;
 &lt;a href="https://github.com/kaushikgopal/alfred-workflows/tree/master/app-uninstaller"&gt;应用卸载器&lt;/a&gt;
 &lt;a href="https://kau.sh/feed.xml#app-uninstaller"&gt;##&lt;/a&gt;
-&lt;/h2&gt;&lt;p&gt;我喜欢 Raycast 的卸载器，因为它会删除&lt;em&gt;所有&lt;/em&gt;残留文件，包括 plist、缓存、容器、启动代理和扩展。其他 Alfred 画廊里的卸载器要么不知为何漏掉了这些，要么需要你安装第三方应用。我自己做了一个！&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;/h2&gt;&lt;p&gt;我喜欢 Raycast 的卸载器，因为它会删除&lt;em&gt;所有&lt;/em&gt;残留文件，包括 plists、缓存、容器、启动代理和扩展。其他 Alfred 画廊的卸载器要么不知为何似乎漏掉了这一点，要么需要你安装第三方应用。我构建了一个自定义的，并为此使用了 Alfred 的新 V6 功能“Alfred UI”：&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
 &lt;source src="https://kau.sh/uninstall.mp4" type="video/mp4"/&gt;
 你的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/uninstall.mp4"&gt;下载&lt;/a&gt;视频。
-&lt;/video&gt;&lt;p&gt;这个工作流还让我有机会试用 Alfred V6 的新功能“Alfred UI”：它会列出你的应用，并在选中时预览所有将被删除的关联文件及其大小。&lt;/p&gt;&lt;hr/&gt;&lt;p&gt;说实话，我在业余时间还做了很多其他自定义工作流。这些只是我抽时间写下来的少数几个。&lt;/p&gt;&lt;svg&gt;&lt;circle&gt;&lt;/circle&gt;&lt;path&gt;&lt;/path&gt;&lt;path&gt;&lt;/path&gt;&lt;/svg&gt;
+&lt;/video&gt;&lt;h3&gt;
+一些说明：
+&lt;a href="https://kau.sh/feed.xml#some-notes-2"&gt;###&lt;/a&gt;
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;它会列出你的应用，预览每个关联文件及其大小（甚至包括沙盒扩展容器）&lt;/li&gt;
+&lt;li&gt;它会自动退出正在运行的应用，解除 Homebrew Casks 的链接，并通过访达将所有内容安全地移到废纸篓，而不是使用 &lt;code&gt;rm -rf&lt;/code&gt;。&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;说实话，我在业余时间还做了很多其他自定义工作流。这些只是我抽时间写下来的少数几个。&lt;/p&gt;&lt;svg&gt;&lt;circle&gt;&lt;/circle&gt;&lt;path&gt;&lt;/path&gt;&lt;path&gt;&lt;/path&gt;&lt;/svg&gt;
 
 
 在我的 GitHub 上找到这些工作流&lt;ul&gt;
 &lt;li&gt;所有内容都在我的
-&lt;a href="https://github.com/kaushikgopal/alfred-workflows"&gt;alfred-workflows 仓库&lt;/a&gt;中开源。&lt;/li&gt;
-&lt;li&gt;正在将其中一些上架到官方 Alfred Gallery。&lt;/li&gt;
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows"&gt;alfred-workflows 仓库&lt;/a&gt;中开源，
+可在
+&lt;a href="https://github.com/kaushikgopal/alfred-workflows/releases"&gt;发布页面&lt;/a&gt;下载可直接导入的版本。&lt;/li&gt;
+&lt;li&gt;目前正在将其中一些收录到官方 Alfred Gallery 中。&lt;/li&gt;
 &lt;/ul&gt;&lt;hr/&gt;&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Raycast 中的无限剪贴板历史记录和偏好设置同步等关键功能，不订阅就无法使用。&lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
