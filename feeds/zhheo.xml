@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>张洪Heo</title><link>https://blog.zhheo.com/</link><description>产品设计师、独立开发者、设计与科技领域自媒体博主</description><language>zh-CN</language><lastBuildDate>Wed, 16 Dec 2026 03:17:46 +0000</lastBuildDate><item><title>GenOffice上手：开源免费AI Office，让AI更好的帮你编辑 Word Excel PPT PDF</title><link>https://blog.zhheo.com/p/mbroswpd.html</link><description>&lt;p&gt;之前我改 Office 文档一直用 WorkBuddy，主要图它改起来方便，改完也让人放心。装上 GenOffice 之后，我把手上的 Word、Excel、PDF 都丢给它试了一遍，然后把 WorkBuddy 卸了。&lt;/p&gt;
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>张洪Heo</title><link>https://blog.zhheo.com/</link><description>产品设计师、独立开发者、设计与科技领域自媒体博主</description><language>zh-CN</language><lastBuildDate>Wed, 16 Dec 2026 06:51:22 +0000</lastBuildDate><item><title>如何判断某一个AI模型的性能怎么样？modeldial上手</title><link>https://blog.zhheo.com/p/toj7as1c.html</link><description>&lt;p&gt;平常会遇到很多类似 “某某模型性能怎么样？”“某某模型比某某模型强吗？强多少？”，大多数模型都会发一些评分测评之类的。说实话我不太关心都有什么分数排行，也不太了解也不太想了解都有什么排行榜。不过确实有需要了解某个模型强多少的需求。&lt;/p&gt;
+&lt;p&gt;因为我自己不是很想去维护和测试这方面，这个体量和精力太耗费了，于是找一些中文友好、直观的站点，最后找到了&lt;a href="https://modeldial.com/" rel="noopener external nofollow" target="_blank"&gt;modeldial&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="modeldial" referrerpolicy="no-referrer" src="https://p.zhheo.com/7855520261216063712.png!blogimg"/&gt;&lt;/p&gt;
+&lt;p&gt;这是一个b站up主做的一个大模型评测站点。是我访问下来最交互友好、中文友好、UI友好的站点了。&lt;/p&gt;
+&lt;p&gt;可以很好的看到模型的能力排名、强多少、哪方面强等。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="模型比较" referrerpolicy="no-referrer" src="https://p.zhheo.com/0112020261216063808.png!blogimg"/&gt;&lt;/p&gt;
+&lt;p&gt;比如我在用opencode go套餐，它里面免费提供了Muse Ember 1.1，我想知道Muse Ember 1.1的水平相比我的主力DeepSeek怎么样，我之前的做法就是问AI，让他去联网搜索调研，最后给了我一个含糊不清的东西。&lt;/p&gt;
+&lt;p&gt;现在，可以通过这个对比功能非常清晰的知道水平了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="模型" referrerpolicy="no-referrer" src="https://p.zhheo.com/1214020261216064005.png!blogimg"/&gt;&lt;/p&gt;
+&lt;p&gt;我们可以看到Muse Ember 1.1比我的ds还要略强一些。比我的ds强还免费，我就果断切换到了Muse Ember 1.1。所以就不需要睁眼瞎的纠结，也不需要大量的调研。我很喜欢这个站。&lt;/p&gt;
+&lt;p&gt;所以迫不及待的跟你分享下～&lt;/p&gt;
+</description><pubDate>Wed, 16 Dec 2026 06:51:22 +0000</pubDate></item><item><title>GenOffice上手：开源免费AI Office，让AI更好的帮你编辑 Word Excel PPT PDF</title><link>https://blog.zhheo.com/p/mbroswpd.html</link><description>&lt;p&gt;之前我改 Office 文档一直用 WorkBuddy，主要图它改起来方便，改完也让人放心。装上 GenOffice 之后，我把手上的 Word、Excel、PDF 都丢给它试了一遍，然后把 WorkBuddy 卸了。&lt;/p&gt;
 &lt;h2 id="软件介绍"&gt;&lt;a href="#软件介绍" title="软件介绍"&gt;&lt;/a&gt;软件介绍&lt;/h2&gt;&lt;p&gt;GenOffice 是 Genspark AI 开源的一套 AI Office，Apache-2.0 协议，macOS、Windows、Linux 都有客户端。它打开和保存的都是真正的 .docx、.xlsx、.pptx，另外还有 PDF、Markdown 和 HTML 编辑器。&lt;/p&gt;
 &lt;p&gt;&lt;img alt="GenOffice 官网" referrerpolicy="no-referrer" src="https://p.zhheo.com/6429720261215032503.png!blogimg"/&gt;&lt;/p&gt;
 &lt;p&gt;软件本身免费，没有广告和水印。AI 功能可以登录 Genspark 用它的额度，也可以填自己的 API key，Claude、OpenAI、Gemini、DeepSeek 这些都在支持列表里，OpenAI 兼容的接口和本地模型服务也能接。&lt;/p&gt;
@@ -187,14 +198,4 @@
 &lt;p&gt;&lt;img alt="最顶级的开源的图片与视频高清放大软件SeedVR2 | aibyte" referrerpolicy="no-referrer" src="https://p.zhheo.com/7156620261209103301.png!blogimg"/&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.aileading.cn/docs/comfyui/plugin-seedvr2_5" rel="noopener external nofollow" target="_blank"&gt;效果图来源&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;如果你也想生成富有细节的放大图，那赶紧试试吧～&lt;/p&gt;
-</description><pubDate>Wed, 09 Dec 2026 10:46:45 +0000</pubDate></item><item><title>腾讯云又免费送无限流量CDN了，腾讯云EO和宝塔的活动可以领一波</title><link>https://blog.zhheo.com/p/5zfhvi9p.html</link><description>&lt;p&gt;我的站点基本上都是用的腾讯云EO加速，腾讯云大善人省了老鼻子钱了。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="腾讯云大善人" referrerpolicy="no-referrer" src="https://p.zhheo.com/9168720261209034121.png!blogimg"/&gt;&lt;/p&gt;
-&lt;p&gt;按照100G20元的CDN费用来讲，腾讯云一个月能给我省下250多块钱，我的天呐。&lt;/p&gt;
-&lt;p&gt;速度对于我这种静态站感觉没啥影响。并且因为是免费cdn，即使被攻击了也不会心痛。并且还自带攻击防护。很不错。&lt;/p&gt;
-&lt;p&gt;之前开通需要兑换码，我之前也发过几批。昨天&lt;a href="https://blog.cikcc.com/" rel="noopener external nofollow" target="_blank"&gt;Cik&lt;/a&gt;发我了活动链接，可以直接免费领。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="免费领套餐" referrerpolicy="no-referrer" src="https://p.zhheo.com/9231820261209034821.png!blogimg"/&gt;&lt;/p&gt;
-&lt;p&gt;活动地址：&lt;a href="https://curl.qcloud.com/4YebTl8g" rel="noopener external nofollow" target="_blank"&gt;立即参与&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;主要是为了宣传宝塔支持了EO加速插件，像是用宝塔的小伙伴也可以用上。这	个加速套餐是一个一级域名消耗一个套餐位置。并且之前用兑换码兑换的用户也可以从这里免费领取一个套餐，所以每个人都可以领哦。&lt;/p&gt;
-&lt;p&gt;&lt;img alt="免费领套餐" referrerpolicy="no-referrer" src="https://p.zhheo.com/3845620261209035017.png!blogimg"/&gt;&lt;/p&gt;
-&lt;p&gt;赶紧试试吧！～&lt;/p&gt;
-</description><pubDate>Wed, 09 Dec 2026 04:17:36 +0000</pubDate></item></channel></rss>
+</description><pubDate>Wed, 09 Dec 2026 10:46:45 +0000</pubDate></item></channel></rss>
