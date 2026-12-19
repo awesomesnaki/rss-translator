@@ -1,6 +1,15 @@
 {
  "alerts": [
   {
+   "body": "<p>从 2026-12-18 03:54 UTC 开始，连续 7 次运行处理失败，这段时间 feed 一直停留在最后一次成功时的内容。</p><p>最近一次的错误：<code>RuntimeError: 上游 feed 为空: text/html; charset=UTF-8 is not an XML media type</code></p><p>详细日志见 <a href=\"https://github.com/awesomesnaki/rss-translator/actions/workflows/translate.yml\">GitHub Actions</a>。</p>",
+   "feed": "cnbeta",
+   "id": "health:cnbeta:failing:2026-12-19T09:46:11Z:0",
+   "kind": "failing",
+   "link": "https://github.com/awesomesnaki/rss-translator/actions/workflows/translate.yml",
+   "time": "2026-12-19T09:46:11Z",
+   "title": "❌ cnbeta 已连续失败 30 小时"
+  },
+  {
    "body": "<p>最后一次出现新条目：2026-11-09</p><p>上游最新一条的发布时间：2026-11-09</p><p>这个源平时大约每 2.1 天更新一次，超过 33 天没有新内容就会报警</p><p>源地址：<a href=\"https://apps.louplummer.lol/feed.atom\">https://apps.louplummer.lol/feed.atom</a></p><p>常见原因：网站改版或搬家（workspaces 就是这样从 beehiiv 搬走的）、第三方 RSSHub 实例停止刷新（AnthropicNews 遇到过）、RSSHub 路由失效、作者确实停更了。确认是作者停更的话，在 config.yaml 里给 appaddict 加 <code>stale_days</code> 调大阈值，或设为 0 关闭检查。</p>",
    "feed": "appaddict",
    "id": "health:appaddict:stale:2026-12-13T05:27:47Z:0",
@@ -88,13 +97,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "DaringFireball": {
-   "activity": "2026-12-18T23:59:17Z",
+   "activity": "2026-12-19T09:46:11Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-18T23:59:17Z",
+   "last_new": "2026-12-19T09:46:11Z",
    "new_times": [
+    "2026-12-19T09:46:11Z",
     "2026-12-18T23:59:17Z",
     "2026-12-18T20:53:31Z",
     "2026-12-18T16:32:45Z",
@@ -113,10 +123,10 @@
     "2026-12-09T07:17:49Z",
     "2026-12-08T21:38:36Z",
     "2026-12-08T08:49:03Z",
-    "2026-12-07T23:27:38Z",
-    "2026-12-06T22:32:46Z"
+    "2026-12-07T23:27:38Z"
    ],
    "seen": [
+    "b6cb824543aa",
     "3c9aa0761191",
     "b8408d340b5f",
     "0c8be1742710",
@@ -128,7 +138,7 @@
     "c2468c9a7541",
     "43af4be129f7",
     "78b601aa651c",
-    "3ea8d0915c96",
+    "5b6f77435d98",
     "88dbeb35e205",
     "4cb7178d715d",
     "152039fc8e88",
@@ -161,7 +171,6 @@
     "311d360718dd",
     "eacb51088a50",
     "11188225d42b",
-    "a7234b884519",
     "90716e653fdf",
     "d89c998bf715",
     "9d06130edbfb"
@@ -305,9 +314,15 @@
   },
   "cnbeta": {
    "activity": "2026-12-18T00:00:17Z",
-   "fail_runs": 6,
+   "fail_runs": 7,
    "fail_since": "2026-12-18T03:54:24Z",
-   "incidents": {},
+   "incidents": {
+    "failing": {
+     "alerted": "2026-12-19T09:46:11Z",
+     "n": 1,
+     "since": "2026-12-18T03:54:24Z"
+    }
+   },
    "last_error": "RuntimeError: 上游 feed 为空: text/html; charset=UTF-8 is not an XML media type",
    "last_new": "2026-12-18T00:00:17Z",
    "new_times": [
@@ -1145,13 +1160,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "somepics": {
-   "activity": "2026-12-19T03:06:55Z",
+   "activity": "2026-12-19T09:46:11Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-19T03:06:55Z",
+   "last_new": "2026-12-19T09:46:11Z",
    "new_times": [
+    "2026-12-19T09:46:11Z",
     "2026-12-19T03:06:55Z",
     "2026-12-18T23:59:17Z",
     "2026-12-18T20:53:31Z",
@@ -1170,10 +1186,11 @@
     "2026-12-14T09:47:07Z",
     "2026-12-13T20:38:12Z",
     "2026-12-13T05:27:47Z",
-    "2026-12-12T12:59:27Z",
-    "2026-12-12T02:57:54Z"
+    "2026-12-12T12:59:27Z"
    ],
    "seen": [
+    "8a14d3976ee0",
+    "4fac18c116ca",
     "3885afbccb9d",
     "51e220e381a3",
     "b5c69ba4e28a",
@@ -1232,13 +1249,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "sspai": {
-   "activity": "2026-12-18T10:08:57Z",
+   "activity": "2026-12-19T09:46:11Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-18T10:08:57Z",
+   "last_new": "2026-12-19T09:46:11Z",
    "new_times": [
+    "2026-12-19T09:46:11Z",
     "2026-12-18T10:08:57Z",
     "2026-12-18T03:54:24Z",
     "2026-12-17T10:40:11Z",
@@ -1257,10 +1275,11 @@
     "2026-12-08T21:38:36Z",
     "2026-12-08T08:49:03Z",
     "2026-12-07T23:27:38Z",
-    "2026-12-07T04:51:55Z",
-    "2026-12-06T14:54:14Z"
+    "2026-12-07T04:51:55Z"
    ],
    "seen": [
+    "b7afda6f97a6",
+    "c127820d0a7e",
     "adbff4e01eaa",
     "86b5dccc3452",
     "fe7991dba476",
@@ -1268,9 +1287,7 @@
     "e47876c7012f",
     "dec909ba7998",
     "ca772cb84a6d",
-    "b37a59c8ca6c",
-    "c705d0e3ca69",
-    "46da78c2ddc9"
+    "b37a59c8ca6c"
    ],
    "since": "2026-11-06T11:40:55Z"
   },
@@ -1442,13 +1459,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "v2ex-hot": {
-   "activity": "2026-12-19T03:06:55Z",
+   "activity": "2026-12-19T09:46:11Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-19T03:06:55Z",
+   "last_new": "2026-12-19T09:46:11Z",
    "new_times": [
+    "2026-12-19T09:46:11Z",
     "2026-12-19T03:06:55Z",
     "2026-12-18T16:32:45Z",
     "2026-12-18T10:08:57Z",
@@ -1467,20 +1485,19 @@
     "2026-12-12T02:57:54Z",
     "2026-12-11T09:37:05Z",
     "2026-12-10T19:01:43Z",
-    "2026-12-10T00:26:04Z",
-    "2026-12-09T07:17:49Z"
+    "2026-12-10T00:26:04Z"
    ],
    "seen": [
+    "e01475e90afe",
+    "cc052c6360c3",
+    "ccfa2dd803ce",
+    "c8fce5fe2a0c",
+    "48435d7f1121",
+    "75200881450a",
+    "0e5dff755f99",
     "d1681a0c6cae",
-    "6c1aad77de04",
-    "d45c3728d0f6",
-    "bcad95e6f936",
-    "8a9159e5d21a",
-    "f83790cedc40",
-    "cc06e490f82c",
-    "3a9da6434a54",
-    "98f7042af8c6",
-    "8b46fd07d1b2"
+    "eb7c22534839",
+    "0822348ea125"
    ],
    "since": "2026-11-06T11:40:55Z"
   },
