@@ -85,6 +85,8 @@ RAM 216 GB&lt;/p&gt;
 比如我搓了个脚本用 LLM 来自动对抗 b 站推荐的💩&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://gist.github.com/pnck/24cf9d2d7137465b21fe9ec7ce5dc7d9" rel="nofollow"&gt;https://gist.github.com/pnck/24cf9d2d7137465b21fe9ec7ce5dc7d9&lt;/a&gt; &lt;/p&gt;
 &lt;p&gt;只需要一个 &lt;code&gt;qwen3.5:4b-mlx&lt;/code&gt; 就能胜任绝大部分需求，轻松常驻后台，内存占用也就跟一个浏览器进程差不多，还是多模态的&lt;/p&gt;
+&lt;/p&gt;&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;#27 uniquejava&lt;/strong&gt;：&lt;p&gt;三年前买的 mac stuido,M2 Max 96GB, 本来是想玩 Java 微服务的。结果真是买对了。现在本地跑的 qwen4 35b a3b uncensored 版本  暴露成 magpie API 给 Opencode 使用, 速度的话是 50~80t/s 使用的 MLX 版本。预加载以后 TTFT 只有几百毫秒&lt;/p&gt;
 &lt;/p&gt;&lt;hr/&gt;</description><pubDate>Sat, 19 Dec 2026 11:56:02 +0000</pubDate></item><item><title>尊界 V800 S800 等召回</title><link>https://www.v2ex.com/t/1265929</link><description>&lt;p&gt;今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标&lt;/p&gt;
 &lt;hr/&gt;&lt;h3&gt;评论&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;#1 snail396&lt;/strong&gt;：&lt;p&gt;余承东：按照华为的质量标准有的车厂一台车都不能发货！&lt;/p&gt;
@@ -213,6 +215,8 @@ RAM 216 GB&lt;/p&gt;
 &lt;/p&gt;&lt;hr/&gt;
 &lt;p&gt;&lt;strong&gt;#20 bao3&lt;/strong&gt;：&lt;p&gt;我从来没有使用过这类软件，系统的就挺好。M1 系列上市就买了，到现在电池仍然是正常，大概 84%（偶尔成 86%）。&lt;/p&gt;
 &lt;p&gt;系统自带的对于绝大多数人来说，已经足够了&lt;/p&gt;
+&lt;/p&gt;&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;#21 mooyo&lt;/strong&gt;：&lt;p&gt;mac 不是原生自带了吗&lt;/p&gt;
 &lt;/p&gt;&lt;hr/&gt;</description><pubDate>Sat, 19 Dec 2026 07:41:08 +0000</pubDate></item><item><title>有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？</title><link>https://www.v2ex.com/t/1265904</link><description>&lt;hr/&gt;&lt;h3&gt;评论&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;#1 deplives&lt;/strong&gt;：&lt;p&gt;绑的 PayPal&lt;/p&gt;
 &lt;/p&gt;&lt;hr/&gt;
@@ -826,7 +830,7 @@ Supplement 1  ·  &lt;span title="2026-12-19 22:55:43 +08:00"&gt;4h 29m ago&lt
 &lt;p&gt;项目地址：&lt;a href="https://github.com/hronro/nativewarden" rel="nofollow"&gt;https://github.com/hronro/nativewarden&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;顺便预告一下，Linux 支持也在计划中，稍后会发布。&lt;/p&gt;
 &lt;hr/&gt;
-Supplement 1  ·  &lt;span title="2026-12-19 16:25:51 +08:00"&gt;10h 58m ago&lt;/span&gt;
+Supplement 1  ·  &lt;span title="2026-12-19 16:25:51 +08:00"&gt;14h 12m ago&lt;/span&gt;
 &lt;p&gt;补一张 macOS 版的截图。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://i.imgur.com/vbYger9.png" target="_blank"&gt;&lt;img referrerpolicy="no-referrer" rel="noreferrer" src="https://i.imgur.com/vbYger9.png"/&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;hr/&gt;&lt;h3&gt;评论&lt;/h3&gt;
@@ -928,4 +932,9 @@ Apple &lt;a href="https://account.apple.com/sign-in" rel="nofollow"&gt;https://a
 &lt;p&gt;&lt;strong&gt;#39 butanediol2d&lt;/strong&gt;：&lt;p&gt;我也很喜欢 native 的软件，但对于密码管理器来说，对于安全性会有更高要求。&lt;br/&gt;
 我猜 OP 在做这个项目的过程中，应该也大量用到 vibe coding。我对 vibe coding 没什么意见，但是这种对安全要求比较高的软件，我希望作者在安全方面有比较深入的了解，而不是 AI 写完 AI 审。&lt;/p&gt;
 &lt;p&gt;所以想知道 OP 对这方面是否有考虑。&lt;/p&gt;
+&lt;/p&gt;&lt;hr/&gt;
+&lt;p&gt;&lt;strong&gt;#40 hronro&lt;/strong&gt;：&lt;p&gt;@&lt;a href="/member/butanediol2d"&gt;butanediol2d&lt;/a&gt;&lt;br/&gt;
+简单来说就是对于客户端而言，安全性没那么重要。密码管理器的设计初衷是防范「服务端不可信」和「跨站撞库」，它会默认假设你的终端设备是可信的。假如攻击者已经拿到了你终端的权限，那任何一款密码管理器客户端都难逃其手，尤其是在你的密码库处于解锁的状态下，几乎对任何攻击者都不设防。换句话说，如果你对你的终端环境没有信心，或许你不应该使用任何一款密码管理软件。&lt;br/&gt;
+NativeWarden 既然是兼容 Bitwarden/Valutwarden 的客户端，加密设计上自然是沿用了 Bitwarden 的方案，这确保了攻击者即使拿到了用于储存密码的加密文件（无论是服务端泄露的还是客户端泄露的），在没有 master password 的情况下都没法拿到你的真实密码。&lt;br/&gt;
+当然 NativeWarden 也还是做了一些简单的防护，比如锁定后主动覆写清零内存、剪贴板定时清空。macOS 上 NativeWarden 开启了 Hardened Runtime，会被系统保护阻止非特权进程附加调试或进行动态库注入。Windows 上现在暂时没做进程级防附加/防调试防护，这个后面也会补上。&lt;/p&gt;
 &lt;/p&gt;&lt;hr/&gt;</description><pubDate>Sat, 19 Dec 2026 02:25:17 +0000</pubDate></item></channel></rss>
