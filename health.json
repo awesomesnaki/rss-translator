@@ -54,13 +54,14 @@
  },
  "feeds": {
   "AnthropicNews": {
-   "activity": "2026-12-17T20:57:19Z",
+   "activity": "2026-12-19T03:06:55Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-17T20:57:19Z",
+   "last_new": "2026-12-19T03:06:55Z",
    "new_times": [
+    "2026-12-19T03:06:55Z",
     "2026-12-17T20:57:19Z",
     "2026-12-16T19:44:18Z",
     "2026-12-16T04:55:21Z",
@@ -73,6 +74,7 @@
     "2026-11-09T22:48:03Z"
    ],
    "seen": [
+    "1abea68a9dcc",
     "2a5f7e9909c8",
     "3eb3cb7f6a65",
     "0c48c9dde8e4",
@@ -81,8 +83,7 @@
     "5a7dfd93e380",
     "5d571233467b",
     "462db626dd31",
-    "d3a1bbdb8125",
-    "2b4d7d1089ca"
+    "d3a1bbdb8125"
    ],
    "since": "2026-11-06T11:40:55Z"
   },
@@ -304,7 +305,7 @@
   },
   "cnbeta": {
    "activity": "2026-12-18T00:00:17Z",
-   "fail_runs": 5,
+   "fail_runs": 6,
    "fail_since": "2026-12-18T03:54:24Z",
    "incidents": {},
    "last_error": "RuntimeError: 上游 feed 为空: text/html; charset=UTF-8 is not an XML media type",
@@ -1144,13 +1145,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "somepics": {
-   "activity": "2026-12-18T23:59:17Z",
+   "activity": "2026-12-19T03:06:55Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-18T23:59:17Z",
+   "last_new": "2026-12-19T03:06:55Z",
    "new_times": [
+    "2026-12-19T03:06:55Z",
     "2026-12-18T23:59:17Z",
     "2026-12-18T20:53:31Z",
     "2026-12-18T16:32:45Z",
@@ -1169,10 +1171,10 @@
     "2026-12-13T20:38:12Z",
     "2026-12-13T05:27:47Z",
     "2026-12-12T12:59:27Z",
-    "2026-12-12T02:57:54Z",
-    "2026-12-11T09:37:05Z"
+    "2026-12-12T02:57:54Z"
    ],
    "seen": [
+    "3885afbccb9d",
     "51e220e381a3",
     "b5c69ba4e28a",
     "0d0d4e07f1db",
@@ -1440,13 +1442,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "v2ex-hot": {
-   "activity": "2026-12-18T16:32:45Z",
+   "activity": "2026-12-19T03:06:55Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-18T16:32:45Z",
+   "last_new": "2026-12-19T03:06:55Z",
    "new_times": [
+    "2026-12-19T03:06:55Z",
     "2026-12-18T16:32:45Z",
     "2026-12-18T10:08:57Z",
     "2026-12-18T03:54:24Z",
@@ -1465,19 +1468,19 @@
     "2026-12-11T09:37:05Z",
     "2026-12-10T19:01:43Z",
     "2026-12-10T00:26:04Z",
-    "2026-12-09T07:17:49Z",
-    "2026-12-08T21:38:36Z"
+    "2026-12-09T07:17:49Z"
    ],
    "seen": [
+    "d1681a0c6cae",
+    "6c1aad77de04",
     "d45c3728d0f6",
-    "8b46fd07d1b2",
-    "4b21bfc0b04f",
-    "7a94b767a8cf",
-    "b42850b3e9b2",
-    "05990148e393",
-    "f7ca19f8a00e",
-    "8e2c22d9275f",
-    "7d4476646b72"
+    "bcad95e6f936",
+    "8a9159e5d21a",
+    "f83790cedc40",
+    "cc06e490f82c",
+    "3a9da6434a54",
+    "98f7042af8c6",
+    "8b46fd07d1b2"
    ],
    "since": "2026-11-06T11:40:55Z"
   },
@@ -1511,10 +1514,10 @@
   },
   "zhheo": {
    "activity": "2026-12-18T10:08:57Z",
-   "fail_runs": 1,
-   "fail_since": "2026-12-18T23:59:17Z",
+   "fail_runs": 0,
+   "fail_since": null,
    "incidents": {},
-   "last_error": "RemoteDisconnected: Remote end closed connection without response",
+   "last_error": "",
    "last_new": "2026-12-18T10:08:57Z",
    "new_times": [
     "2026-12-18T10:08:57Z",
