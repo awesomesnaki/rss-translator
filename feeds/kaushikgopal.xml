@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Mon, 30 Nov 2026 00:11:30 +0000</lastBuildDate><item><title>在Alfred 6中重建Raycast的最佳功能（无需订阅）</title><link>https://kau.sh/blog/alfred-again-with-ai/</link><description>&lt;p&gt;我长期以来一直是 &lt;a href="https://www.alfredapp.com/"&gt;Alfred&lt;/a&gt; 应用的
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Sun, 20 Dec 2026 00:55:13 +0000</lastBuildDate><item><title>在代码模式的工具调用标记中显示更多有用信息</title><link>https://kau.sh/blog/better-codemode-tool-call-display/</link><description>&lt;p&gt;我最近在使用 Pi 时，无法判断智能体是否使用了某个特定的技能。&lt;/p&gt;&lt;p&gt;我使用了我那个
+&lt;a href="https://www.npmjs.com/package/@pi-kaush/pi-tool-call-markers"&gt;还算小有名气的 Pi 扩展&lt;/a&gt;
+&lt;code&gt;pi-tool-call-markers&lt;/code&gt;，因为它是减少框架冗余输出、同时又能一眼看清关键信息的最佳方式。我通常只需扫一眼日志，就能确切知道智能体做了什么。&lt;/p&gt;&lt;p&gt;但随着高级模型越来越频繁地使用
+&lt;a href="https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/codemode.md"&gt;codemode&lt;/a&gt;，细节可能会被淹没在 &lt;code&gt;bash&lt;/code&gt; 和其他通用工具调用中。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;就我而言，我想知道智能体是否读取了
+&lt;code&gt;writing-prose/SKILL.md&lt;/code&gt;。以下是我在 Pi 中看到的内容：&lt;/p&gt;&lt;pre&gt;&lt;code&gt;▏¢ 3 calls [read ×3]
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;很难分辨，但它确实读了！那三次 &lt;code&gt;read&lt;/code&gt; 调用中，有一次就是读取该技能的。顺便说一句，我认为这个输出已经&lt;em&gt;远比&lt;/em&gt;其他框架的冗余输出好得多了。但我们还能做得更好。&lt;/p&gt;&lt;p&gt;我最关心的是智能体在那次 ¢odemode 调用中使用了哪些工具，以及是否有任何调用失败。于是，凭借 Pi 开发者赋予我的能力，我又对它做了一点调整。&lt;/p&gt;&lt;p&gt;现在，同样的三次读取看起来是这样的：&lt;/p&gt;&lt;pre&gt;&lt;code&gt;▏¢ 3 calls [⛣ instructions, § skill ×2]
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;不错！现在我知道智能体在那一次 codemode 调用中读取了它的指令和两个技能。但你可能会问，是哪两个技能？&lt;/p&gt;&lt;p&gt;&lt;em&gt;单击&lt;/em&gt;该行即可查看：&lt;/p&gt;&lt;pre&gt;&lt;code&gt;▏¢ 3 calls [⛣ instructions, § skill ×2] → 0.1s
+▏ ⛣ AGENTS.md
+▏ § /path/to/writing-prose/SKILL.md
+▏ § /path/to/writing-notes/SKILL.md
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;再次单击即可查看 Pi 的完整输出。&lt;/p&gt;&lt;p&gt;请看下方视频中的第二批。JS 运行到了结束，但该行仍然显示 &lt;code&gt;2/6 failed&lt;/code&gt;。单击一次就能告诉我智能体无法读取哪两个文件以及原因。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/codemode-demo.mp4" type="video/mp4"/&gt;
+你的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/codemode-demo.mp4"&gt;下载&lt;/a&gt;该视频。
+&lt;/video&gt;&lt;p&gt;正是这样的小细节，让我实在很难切换到其他框架。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:2"&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;要在你的 Pi 中安装它：&lt;/p&gt;&lt;pre&gt;&lt;code&gt;pi install npm:@pi-kaush/pi-tool-call-markers
+&lt;/code&gt;&lt;/pre&gt;&lt;hr/&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;现在感觉&lt;a href="https://x.com/kaushikgopal/status/2108600769176101368"&gt;这个预测&lt;/a&gt;得到了相当充分的印证。只是说说而已。&lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;感谢 Gemini 的各位，终于让 Neon 可供第三方框架使用了。&lt;a href="https://kau.sh/feed.xml#fnref:2"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description><pubDate>Sun, 20 Dec 2026 00:55:13 +0000</pubDate></item><item><title>在Alfred 6中重建Raycast的最佳功能（无需订阅）</title><link>https://kau.sh/blog/alfred-again-with-ai/</link><description>&lt;p&gt;我长期以来一直是 &lt;a href="https://www.alfredapp.com/"&gt;Alfred&lt;/a&gt; 应用的
 &lt;a href="https://www.alfredapp.com/shop/"&gt;Mega Supporter&lt;/a&gt;，但最近转投了
 &lt;a href="https://www.raycast.com/"&gt;Raycast&lt;/a&gt;。&lt;/p&gt;&lt;p&gt;并不是 Alfred 缺少功能；他们有
 &lt;a href="https://www.alfredapp.com/workflows/"&gt;Workflows&lt;/a&gt;，基本上可以让你
@@ -365,48 +386,4 @@ OpenRouter 宕机而卡住。检查器看到“进行中”，但如果会话
 随着我对环路建立更多信心，这种情况可能会改变。 &lt;a href="https://kau.sh/feed.xml#fnref:2"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-</description><pubDate>Mon, 22 Jun 2026 20:39:22 +0000</pubDate></item><item><title>Moxy - 我的新编程字体</title><link>https://kau.sh/blog/moxy/</link><description>&lt;figure&gt;
-&lt;img alt="Moxy — a monospaced coding font" referrerpolicy="no-referrer" src="https://kau.sh/specimen.png"/&gt;
-&lt;/figure&gt;
-&lt;p&gt;每次我切换或试用新字体时，我都会在 &lt;a href="https://kau.sh/tags/my-new-programming-font/"&gt;my-new-programming-font&lt;/a&gt; 系列中记录下来。&lt;/p&gt;
-&lt;p&gt;其中比较受欢迎的有：&lt;a href="https://kau.sh/blog/ibm-plex-mono/"&gt;IBM Plex Mono&lt;/a&gt;、&lt;a href="https://kau.sh/blog/recursive/"&gt;Recursive&lt;/a&gt;、&lt;a href="https://kau.sh/blog/commit-mono/"&gt;Commit Mono&lt;/a&gt;、Berkeley Mono。&lt;/p&gt;
-&lt;p&gt;这次有点不同。这是一个我自己“制作”的字体，我称之为 &lt;a href="https://github.com/kaushikgopal/font-moxy"&gt;&lt;strong&gt;Moxy&lt;/strong&gt;&lt;/a&gt;。&lt;/p&gt;
-&lt;h2 id="built-on-strong-bones"&gt;
-建立在坚实的基础之上
-&lt;a href="https://kau.sh/feed.xml#built-on-strong-bones"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;Moxy 是基于 &lt;a href="https://www.recursive.design/"&gt;Recursive&lt;/a&gt; 构建的。说它是一款新字体有些牵强——它只是在 Recursive 的基础上，加入了一套个性化的字符选择，并对原版做了一些修正。&lt;/p&gt;
-&lt;p&gt;我喜欢 Recursive 的两点：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;它是最易读、最清晰的字体之一&lt;/li&gt;
-&lt;li&gt;它很有格调&lt;sup id="fnref:1"&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Recursive 也是推动可变字体发展的 &lt;a href="https://www.recursive.design/process/"&gt;先驱&lt;/a&gt;。&lt;/p&gt;
-&lt;p&gt;我一直在测试和把玩的另一款字体是 &lt;a href="https://github.com/mishamyrt/Lilex"&gt;Lilex&lt;/a&gt;。它再次流行起来，是因为像 Zed 这样的编辑器把它作为默认字体。Lilex 实际上只是 IBM Plex Mono 加上一套特殊字符和连字选择。它在很多方面都是一款出色的字体，也是我经常切换过去的字体。&lt;/p&gt;
-&lt;p&gt;Lilex 有一些我绝对喜欢用于编程的连字。所以，借助 AI 编程的力量，我心想：如果我能用上 Recursive，但又带有 Lilex 的一些字形，那会怎么样？&lt;/p&gt;
-&lt;p&gt;于是，Moxy 诞生了。&lt;/p&gt;
-&lt;h2 id="whats-different"&gt;
-有什么不同：
-&lt;a href="https://kau.sh/feed.xml#whats-different"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;figure&gt;
-&lt;img alt="Recursive vs Moxy, side by side — parentheses, long arrows, connected bars, dashes, escape backslash, letterforms, and extra arrows" referrerpolicy="no-referrer" src="https://kau.sh/comparison.png"/&gt;
-&lt;/figure&gt;
-&lt;p&gt;这款字体预置了我对 Recursive 的特定字符选择。但你可以根据自己的偏好随时替换它们。&lt;/p&gt;&lt;figure&gt;
-&lt;img alt="Customizability for Moxy" referrerpolicy="no-referrer" src="https://kau.sh/opentype-features.png"/&gt;
-&lt;/figure&gt;
-&lt;h2 id="install-it"&gt;
-安装它
-&lt;a href="https://kau.sh/feed.xml#install-it"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;下载 &lt;a href="https://github.com/kaushikgopal/font-moxy/releases/tag/v1"&gt;v1 发行版&lt;/a&gt;，解压缩，然后像安装其他字体一样安装这些 &lt;code&gt;.ttf&lt;/code&gt; 文件。&lt;/p&gt;
-&lt;p&gt;或者，使用 &lt;code&gt;brew&lt;/code&gt;：&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;brew install --cask kaushikgopal/tools/font-moxy
-&lt;/code&gt;&lt;/pre&gt;
-&lt;hr/&gt;
-&lt;ol&gt;
-&lt;li id="fn:1"&gt;
-&lt;p&gt;人们理所当然地喜爱并推崇 JetBrains Mono。他们一直问我为什么不引用或提及它。我很高兴 JetBrains Mono 存在，但我发现它是一种“单调”的字体——这并不总是坏事。当你看到 Recursive 时，它会让你眼前一亮。 &lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-</description><pubDate>Tue, 16 Jun 2026 07:00:00 +0000</pubDate></item></channel></rss>
+</description><pubDate>Mon, 22 Jun 2026 20:39:22 +0000</pubDate></item></channel></rss>
