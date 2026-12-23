@@ -1,6 +1,6 @@
 # RSS 中文翻译源
 
-更新时间: 2026-12-23 03:48 UTC
+更新时间: 2026-12-23 11:01 UTC
 
 ## 订阅链接
 
@@ -15,7 +15,6 @@
 - indieapp: https://awesomesnaki.github.io/rss-translator/feeds/indieapp.xml
 - kaushikgopal: https://awesomesnaki.github.io/rss-translator/feeds/kaushikgopal.xml
 - landiannews: https://awesomesnaki.github.io/rss-translator/feeds/landiannews.xml
-- mac52ipod: https://awesomesnaki.github.io/rss-translator/feeds/mac52ipod.xml
 - macmenubar: https://awesomesnaki.github.io/rss-translator/feeds/macmenubar.xml
 - marco: https://awesomesnaki.github.io/rss-translator/feeds/marco.xml
 - nicenews: https://awesomesnaki.github.io/rss-translator/feeds/nicenews.xml
@@ -27,6 +26,7 @@
 - thinkingoutloud: https://awesomesnaki.github.io/rss-translator/feeds/thinkingoutloud.xml
 - v2ex-hot: https://awesomesnaki.github.io/rss-translator/feeds/v2ex-hot.xml
 - workspaces: https://awesomesnaki.github.io/rss-translator/feeds/workspaces.xml
+- zhheo: https://awesomesnaki.github.io/rss-translator/feeds/zhheo.xml
 
 点击上面的链接即可获取订阅地址。
 
