@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Mon, 21 Dec 2026 17:40:32 +0000</lastBuildDate><item><title>你能把它记在脑子里吗？</title><link>https://kau.sh/blog/keep-it-in-your-head/</link><description>&lt;p&gt;用AI构建东西，感觉就像攥着一把沙子，解决方案在你脚下冒着泡被一击而溃。&lt;/p&gt;&lt;p&gt;不过，有些人把AI用得炉火纯青，对自己的手艺完全掌控。这一点在他们所做的产品中显而易见。&lt;/p&gt;&lt;p&gt;我最近非常幸运地采访了几位这样的人（&lt;a href="https://fragmentedpodcast.com/episodes/310/"&gt;Mitchell&lt;/a&gt;、&lt;a href="https://fragmentedpodcast.com/episodes/312/"&gt;Mario &amp;amp; Armin&lt;/a&gt;）。他们反复回到同一个理念：&lt;strong&gt;把它装进脑子里&lt;/strong&gt;。你不必了解代码中的每一个细微之处和转折，但你需要一张清晰的地图，知道整体是如何拼合在一起的。&lt;/p&gt;&lt;p&gt;当Mario（以Pi闻名）提到这一点时，我第一次有了顿悟：&lt;/p&gt;&lt;p&gt;让接口保持小巧，小到能装进你的脑子里。&lt;/p&gt;&lt;p&gt;Mitchell则从另一个角度切入，提出了他的“白板辩护”：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“白板辩护”：我应该能在任何时候把你拉到一边，让你解释你交付过的任何一个面向客户的系统。你应该能够清楚地解释它是如何运作的，并为你所做的决策辩护。这是我衡量负责任地使用AI的标准。&lt;br/&gt;&lt;br/&gt;我……&lt;/p&gt;— Mitchell Hashimoto (@mitchellh) &lt;a href="https://x.com/mitchellh/status/2100249348345057389?ref_src=twsrc%5Etfw"&gt;2026年9月16日&lt;/a&gt;&lt;/blockquote&gt;&lt;p&gt;即使在软件工程之外，Brian Chesky也指出了同样的事情：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;创始人CEO之所以如此难以被取代，其中一个原因是他们实际上也是首席产品官。他们知道产品是如何构建的，能把整个产品装进脑子里，并且拥有重塑它的愿景和权威。&lt;br/&gt;&lt;br/&gt;当他们离开时，CEO的职位会被填补，……&lt;/p&gt;— Brian Chesky (@bchesky) &lt;a href="https://x.com/bchesky/status/2124660300075225464?ref_src=twsrc%5Etfw"&gt;2026年11月23日&lt;/a&gt;&lt;/blockquote&gt;&lt;p&gt;你无法驾驭或重塑一个你脑子里装不下的东西。当你拥有那张地图时，AI就只是一个辅助工具。&lt;/p&gt;&lt;p&gt;每当我构建东西或凭感觉写代码时，我开始更多地这样做，而且它正在带来回报。即使我的智能体以惊人的速度构建，我也感觉更有掌控感。&lt;/p&gt;&lt;p&gt;你能把它装进脑子里吗？&lt;/p&gt;</description><pubDate>Mon, 21 Dec 2026 17:40:32 +0000</pubDate></item><item><title>在代码模式的工具调用标记中显示更多有用信息</title><link>https://kau.sh/blog/better-codemode-tool-call-display/</link><description>&lt;p&gt;我最近在使用 Pi 时，无法判断智能体是否使用了某个特定的技能。&lt;/p&gt;&lt;p&gt;我使用了我那个
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kaushik Gopal's Website (中文)</title><link>https://kau.sh/</link><description>近期内容 - Kaushik Gopal 的网站</description><language>zh-CN</language><lastBuildDate>Wed, 23 Dec 2026 22:37:32 +0000</lastBuildDate><item><title>软件中间层正在减少</title><link>https://kau.sh/blog/the-software-middle-is-thinning-out/</link><description>&lt;p&gt;上个月，Raycast 发布了一款 iOS 键盘，它使用了一个巧妙的技巧&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;，无需在应用之间来回切换即可运行语音听写。五年前，这样的功能可以为你的初创公司赢得六个月的先发优势。但在 24 小时内，&lt;a href="https://x.com/brunocbreis/status/2123416836356354106"&gt;其他&lt;/a&gt; &lt;a href="https://x.com/ryanvogel/status/2123455704019177497"&gt;开发者&lt;/a&gt;就复现了这个技巧，并在 TestFlight 上发布了免费键盘。&lt;/p&gt;&lt;p&gt;当网上的人们哀叹软件创新已死时，Raycast 进行了反驳，表示他们的优势在于以&lt;a href="https://x.com/peduarte/status/2123798933000311215"&gt;前沿速度&lt;/a&gt;推进。我支持他们，但不祥之兆已经显而易见。很少有人愿意为键盘再付一份月度订阅费。当然，Raycast 还做了很多其他事情，但像原地听写这样一个突出的功能，过去单凭自身就能吸引人们订阅月度计划。&lt;/p&gt;&lt;p&gt;我认为那个时代已经结束了。软件中间层正在变薄。&lt;/p&gt;&lt;video controls="controls" loop="loop" width="100%"&gt;
+&lt;source src="https://kau.sh/software-middle.mp4" type="video/mp4"/&gt;
+您的浏览器不支持 HTML5 视频。&lt;a href="https://kau.sh/software-middle.mp4"&gt;下载&lt;/a&gt;视频。
+&lt;/video&gt;&lt;p&gt;如果将执行复杂度与软件产品的付费意愿绘制成图，AI 之前的曲线从一条平坦的基线开始，随着软件规模的扩大而攀升。越难的产品越难被替代，所以人们愿意为之支付更多。&lt;/p&gt;&lt;p&gt;如今，你很难避免向某家大型 AI 实验室支付月度订阅费。每月为原始技术付费，降低了人们为成品软件付费的意愿。即使普通用户从不接触编程智能体，一个开发者利用一个空闲周末就能提取出一个热门功能，并发布任何人都能安装的免费或开源替代品。&lt;/p&gt;&lt;p&gt;我认为这条曲线将软件大致分成了三类。&lt;/p&gt;&lt;figure&gt;
+&lt;img alt="Chart of willingness to spend against execution complexity. After AI, the middle bucket of subscription software drops into a crater while AI subscriptions rise." referrerpolicy="no-referrer" src="https://kau.sh/post-ai-regimes.webp"/&gt;
+&lt;figcaption&gt;
+这显然是一条示意性曲线。
+&lt;/figcaption&gt;
+&lt;/figure&gt;&lt;p&gt;&lt;strong&gt;第一类&lt;/strong&gt;表现良好：&lt;strong&gt;一次性买断&lt;/strong&gt;软件，无论是可灵活调整的工具，还是针对细分工作流的小型应用。没有人想在信用卡账单上再多一个漏水的桶。一次性付费可以让你免去配置的琐事，以及消耗自己的 token 来研究和维护修复方案的枯燥。我用一个智能体&lt;a href="https://kau.sh/blog/alfred-again-with-ai/"&gt;在 Alfred 中重建了我日常的 Raycast 工作流&lt;/a&gt;，并升级了我的 Alfred 终身许可证。我现在拥有的方案对我来说效果更好，因为 Alfred 给了我一个可灵活调整的本地基础。你只需付一次费，然后每当需要新功能时，就可以把它调整成适合自己工作流的样子。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;中间层&lt;/strong&gt;正在崩塌：那些捆绑功能、以&lt;strong&gt;订阅付费&lt;/strong&gt;方式销售的传统软件。这些应用塞进几十项功能来为月费正名，而大多数买家只用其中一小部分。以播客剪辑为例。多年来在&lt;a href="https://fragmentedpodcast.com"&gt;Fragmented&lt;/a&gt;上，我按月订阅 Adobe Audition 和 Riverside。它们都是很棒的工具，但要把质量做好，就得在 Riverside、Audition 和 iZotope RX 之间跳来跳去，走完一套繁琐的手动步骤。这种摩擦拖慢了我们的速度，以至于我有几期节目没能按时发布。某个沮丧的周末，我搭建了一套自定义流程，从头到尾跑完我的确切步骤。那个周末干掉了两个我心甘情愿付了好几年的月度订阅。&lt;/p&gt;&lt;p&gt;付费订阅的意愿在&lt;strong&gt;第三层&lt;/strong&gt;又回升了，那里的价值&lt;strong&gt;在代码之外&lt;/strong&gt;。我每年花 48 美元订阅 Obsidian Sync。很多开发者都做过启动器和 Markdown 编辑器，但很少有人做出一个你愿意托付多年跨设备笔记的加密同步系统。人们每月付钱给 Spotify 和 Netflix，买的是授权音乐和影视库。硬件和机器人公司搬运的是物理原子，社交网络靠网络效应运转，因为其他人已经都在那里了。这些都不是一个周末、200 行代码的仓库能装下的。&lt;/p&gt;&lt;p&gt;如果你今天在做软件，我认为你要么在第一层，要么在第三层。&lt;/p&gt;&lt;hr/&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Apple 禁止 iOS 键盘扩展直接访问麦克风，所以第三方键盘通常会切换到主应用录制音频，再跳回来粘贴文本。Raycast 在键盘扩展里藏了一个 1x1 的 WKWebView，就地捕获音频。&lt;a href="https://kau.sh/feed.xml#fnref:1"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description><pubDate>Wed, 23 Dec 2026 22:37:32 +0000</pubDate></item><item><title>你能把它记在脑子里吗？</title><link>https://kau.sh/blog/keep-it-in-your-head/</link><description>&lt;p&gt;用AI构建东西，感觉就像攥着一把沙子，解决方案在你脚下冒着泡被一击而溃。&lt;/p&gt;&lt;p&gt;不过，有些人把AI用得炉火纯青，对自己的手艺完全掌控。这一点在他们所做的产品中显而易见。&lt;/p&gt;&lt;p&gt;我最近非常幸运地采访了几位这样的人（&lt;a href="https://fragmentedpodcast.com/episodes/310/"&gt;Mitchell&lt;/a&gt;、&lt;a href="https://fragmentedpodcast.com/episodes/312/"&gt;Mario &amp;amp; Armin&lt;/a&gt;）。他们反复回到同一个理念：&lt;strong&gt;把它装进脑子里&lt;/strong&gt;。你不必了解代码中的每一个细微之处和转折，但你需要一张清晰的地图，知道整体是如何拼合在一起的。&lt;/p&gt;&lt;p&gt;当Mario（以Pi闻名）提到这一点时，我第一次有了顿悟：&lt;/p&gt;&lt;p&gt;让接口保持小巧，小到能装进你的脑子里。&lt;/p&gt;&lt;p&gt;Mitchell则从另一个角度切入，提出了他的“白板辩护”：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;“白板辩护”：我应该能在任何时候把你拉到一边，让你解释你交付过的任何一个面向客户的系统。你应该能够清楚地解释它是如何运作的，并为你所做的决策辩护。这是我衡量负责任地使用AI的标准。&lt;br/&gt;&lt;br/&gt;我……&lt;/p&gt;— Mitchell Hashimoto (@mitchellh) &lt;a href="https://x.com/mitchellh/status/2100249348345057389?ref_src=twsrc%5Etfw"&gt;2026年9月16日&lt;/a&gt;&lt;/blockquote&gt;&lt;p&gt;即使在软件工程之外，Brian Chesky也指出了同样的事情：&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;创始人CEO之所以如此难以被取代，其中一个原因是他们实际上也是首席产品官。他们知道产品是如何构建的，能把整个产品装进脑子里，并且拥有重塑它的愿景和权威。&lt;br/&gt;&lt;br/&gt;当他们离开时，CEO的职位会被填补，……&lt;/p&gt;— Brian Chesky (@bchesky) &lt;a href="https://x.com/bchesky/status/2124660300075225464?ref_src=twsrc%5Etfw"&gt;2026年11月23日&lt;/a&gt;&lt;/blockquote&gt;&lt;p&gt;你无法驾驭或重塑一个你脑子里装不下的东西。当你拥有那张地图时，AI就只是一个辅助工具。&lt;/p&gt;&lt;p&gt;每当我构建东西或凭感觉写代码时，我开始更多地这样做，而且它正在带来回报。即使我的智能体以惊人的速度构建，我也感觉更有掌控感。&lt;/p&gt;&lt;p&gt;你能把它装进脑子里吗？&lt;/p&gt;</description><pubDate>Mon, 21 Dec 2026 17:40:32 +0000</pubDate></item><item><title>在代码模式的工具调用标记中显示更多有用信息</title><link>https://kau.sh/blog/better-codemode-tool-call-display/</link><description>&lt;p&gt;我最近在使用 Pi 时，无法判断智能体是否使用了某个特定的技能。&lt;/p&gt;&lt;p&gt;我使用了我那个
 &lt;a href="https://www.npmjs.com/package/@pi-kaush/pi-tool-call-markers"&gt;还算小有名气的 Pi 扩展&lt;/a&gt;
 &lt;code&gt;pi-tool-call-markers&lt;/code&gt;，因为它是减少框架冗余输出、同时又能一眼看清关键信息的最佳方式。我通常只需扫一眼日志，就能确切知道智能体做了什么。&lt;/p&gt;&lt;p&gt;但随着高级模型越来越频繁地使用
 &lt;a href="https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/codemode.md"&gt;codemode&lt;/a&gt;，细节可能会被淹没在 &lt;code&gt;bash&lt;/code&gt; 和其他通用工具调用中。&lt;sup&gt;&lt;a href="https://kau.sh/feed.xml#fn:1"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&lt;p&gt;就我而言，我想知道智能体是否读取了
@@ -160,52 +172,4 @@ Alfred 自定义
 &lt;li&gt;
 &lt;p&gt;至少从 2016 年起，我就一直是 Alfred 的 Mega Supporter，这太疯狂了。大概是我使用时间最长的付费应用。&lt;a href="https://kau.sh/feed.xml#fnref:3"&gt;↩︎&lt;/a&gt;&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ol&gt;</description><pubDate>Mon, 30 Nov 2026 00:11:30 +0000</pubDate></item><item><title>谷歌圆桌会议：智能体编程的未来（安卓开发者峰会）</title><link>https://kau.sh/ppt/android-dev-summit-agentic-coding/</link><description>&lt;p&gt;在2026年Android开发者峰会上，由Ben Trengrove主持、Google组织的一场专题讨论，探讨了开发者如何使用AI辅助编码、智能体以及开发者工具。&lt;/p&gt;&lt;p&gt;我们讨论了交付速度与生产力、软件生命周期中的瓶颈、代码审查、部署安全性、遗留系统现代化、CI基础设施以及AI的成本。&lt;/p&gt;</description><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate></item><item><title>成为真正AI原生软件公司意味着什么</title><link>https://kau.sh/blog/ai-native-company/</link><description>&lt;p&gt;每个人都说他们正在以AI原生的方式重建公司。但这意味着什么呢？&lt;/p&gt;
-&lt;p&gt;大多数公司会观察现有员工的工作内容，然后尝试用AI将其自动化。这并非真正的AI原生。这只是在浅尝辄止。一个真正的AI原生公司会重新思考每一个角色，并打破角色之间的壁垒。&lt;/p&gt;
-&lt;p&gt;没有人能完全预测这一切，但这里是我的草图。这并不详尽，但希望能激发一些灵感：&lt;/p&gt;
-更多 
-&lt;h1 id="role-changes"&gt;
-角色变化
-&lt;a href="https://kau.sh/feed.xml#role-changes"&gt;#&lt;/a&gt;
-&lt;/h1&gt;
-&lt;h2 id="quality-assurance"&gt;
-质量保证
-&lt;a href="https://kau.sh/feed.xml#quality-assurance"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;QA团队通常会找到bug，并尽职尽责地将其记录在Jira中。工程团队的能力有限，所以他们只修复P1级的bug，其他则被冻结。P2和P3级的bug在待办列表中逐渐被遗忘——那些界面小问题、文案、小修复等。&lt;/p&gt;
-&lt;p&gt;一个AI原生的QA团队会记录bug，并立即将一个代理指派给它。代理先进行初步分析，找出根本原因，提出修复方案，并创建一个PR——然后立即将测试版本发回给QA进行验证。在此过程中，bug的详细信息会不断更新，所以如果需要升级给构建该功能的工程师，所有上下文都已经准备就绪。更先进的团队会设置一个&lt;a href="https://kau.sh/blog/responsible-loop-engineering"&gt;循环&lt;/a&gt;，一旦bug被记录就会立即触发。&lt;/p&gt;
-&lt;h2 id="product-managers"&gt;
-产品经理
-&lt;a href="https://kau.sh/feed.xml#product-managers"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;产品经理对业务和目标非常了解。他们会写一份深思熟虑的PRD——但往往只完成了70%。他们怎么可能把完整的代码库和每一个边缘情况都记在脑子里呢？工程师开始构建，在功能开发过程中遇到这些边缘情况，就会反馈给直觉更敏锐的PM。PM调整PRD，再交回给工程师。这剩下的30%内容中的每一个细节都可能会经历这样的循环，这对所有人来说都非常令人沮丧。&lt;/p&gt;&lt;p&gt;一个AI原生产品经理派遣一个智能体去查看真实代码，提前找出那些分叉，并快速搭建一次性原型来探索每个分叉。他们维护一个过往决策简报的知识库，这样团队就不必重复构建已经被排除的方案。有了这些，他们就能产出一份完整规格的产品需求文档——甚至更进一步，包含定义完成标准的端到端测试。&lt;/p&gt;
-&lt;h2 id="designers"&gt;
-设计师
-&lt;a href="https://kau.sh/feed.xml#designers"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;设计师在Figma中绘制界面并交付出去，希望最终产品与他们的像素级完美规格一致。但实际上，这种情况多久会发生一次？当他们在进行用户研究或测试应用时，会发现大量设计瑕疵、用户体验缺陷和文案建议——然后提交工单并等待。&lt;/p&gt;
-&lt;p&gt;一个AI原生设计师会在真实应用上、使用真实数据和真实状态来制作多个原型变体。他们可以利用实际代码库的一次性构建进行尝试，并朝着更强大、更真实的规格进行设计——同时考虑真实限制，比如那个动画在Android 12设备上实际运行的效果。与打磨相关的工作不再在工单的荒芜之地中消亡。它通过QA使用的相同循环运行：智能体进行修改并预检一个构建版本，让设计师用眼睛检查。他们拥有品味，而现在也有了当场交付的能力。&lt;/p&gt;
-&lt;h2 id="data-scientists"&gt;
-数据科学家
-&lt;a href="https://kau.sh/feed.xml#data-scientists"&gt;##&lt;/a&gt;
-&lt;/h2&gt;
-&lt;p&gt;数据科学家处于下游，因此他们最后感受到每一次变化。他们往往在功能基本完成、工程师需要添加埋点时被卷入。或者更糟，他们发现工程师在重构中重命名了某个事件，导致关键任务仪表盘在生产环境中悄然崩溃——几天后才被发现，而此时构建已经发布。&lt;/p&gt;
-&lt;p&gt;老做法：提交工单并等待工程团队处理。而一个AI原生数据科学家则会直接使用智能体——追踪到某个重命名事件导致的问题，并通过拉取请求发送修复，或者在他们自己还无法测量的指标上添加埋点，无需等待任何人。&lt;/p&gt;&lt;p&gt;更进一步，过去检验假设的方法是发布产品，等待真实数据积累，然后依靠工程和产品团队进行修改。而一个原生于AI的数据科学家在产品发布之前就进行测试——生成合成数据并使用智能体模拟场景，向产品经理展示哪个选项更优，然后将胜出的方法作为PR提交给工程团队审核、调整并最终发布。&lt;/p&gt;
-&lt;h1 id="so-what-does-the-engineers-role-look-like"&gt;
-那么工程师的角色是什么样子的？
-&lt;a href="https://kau.sh/feed.xml#so-what-does-the-engineers-role-look-like"&gt;#&lt;/a&gt;
-&lt;/h1&gt;
-&lt;p&gt;如果你注意到上述趋势，我们正在将工程团队通常所做的许多工作分配给其他角色。那么工程师还剩下什么？&lt;/p&gt;
-&lt;p&gt;很多。我看到三种角色正在出现：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;产品工程师&lt;/strong&gt;：说实话，这个角色与原生于AI的产品经理之间的界限变得模糊——最终会融合。我并不是说工程师变成产品经理，或者产品经理变成工程师。我认为两者都在走向一种“产品专家”的角色：这些人是高度有主见的，对产品了如指掌，能够在几天内将一个想法变成实际功能。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;系统工程师&lt;/strong&gt;：平台的守护者。他们确保代码库健康，理解基础设施的限制，并对架构如何发展做出判断。当有五种构建方式时，他们会选择将来不会造成问题的那一种。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;&lt;strong&gt;循环工程师&lt;/strong&gt;：我认为这成为了全栈软件工程师的角色。这些人为其他所有角色构建和维护循环：收件箱、触发器、验证门、升级路径。QA、产品经理、设计师和数据科学家不应该去连接这些连接器——他们应该做上面描述的工作。当角色之间的壁垒消失时，循环工程师就是承重结构。我在&lt;a href="https://kau.sh/blog/responsible-loop-engineering/"&gt;循环工程&lt;/a&gt;中深入探讨了其机制。这是真正的工程工作，必须有人来负责。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;将AI附加到我们现有的工作上，并不是建立一家原生于AI的软件公司的方法。你必须重新思考角色，并拆除它们之间的壁垒。&lt;/p&gt;</description><pubDate>Wed, 01 Jul 2026 20:00:00 +0000</pubDate></item></channel></rss>
+&lt;/ol&gt;</description><pubDate>Mon, 30 Nov 2026 00:11:30 +0000</pubDate></item><item><title>谷歌圆桌会议：智能体编程的未来（安卓开发者峰会）</title><link>https://kau.sh/ppt/android-dev-summit-agentic-coding/</link><description>&lt;p&gt;在2026年Android开发者峰会上，由Ben Trengrove主持、Google组织的一场专题讨论，探讨了开发者如何使用AI辅助编码、智能体以及开发者工具。&lt;/p&gt;&lt;p&gt;我们讨论了交付速度与生产力、软件生命周期中的瓶颈、代码审查、部署安全性、遗留系统现代化、CI基础设施以及AI的成本。&lt;/p&gt;</description><pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate></item></channel></rss>
