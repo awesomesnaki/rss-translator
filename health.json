@@ -1,6 +1,24 @@
 {
  "alerts": [
   {
+   "body": "<p>从 2026-12-29 17:38 UTC 开始，连续 5 次运行处理失败，这段时间 feed 一直停留在最后一次成功时的内容。</p><p>最近一次的错误：<code>RemoteDisconnected: Remote end closed connection without response</code></p><p>详细日志见 <a href=\"https://github.com/awesomesnaki/rss-translator/actions/workflows/translate.yml\">GitHub Actions</a>。</p>",
+   "feed": "somepics",
+   "id": "health:somepics:failing:2026-12-31T00:13:10Z:0",
+   "kind": "failing",
+   "link": "https://github.com/awesomesnaki/rss-translator/actions/workflows/translate.yml",
+   "time": "2026-12-31T00:13:10Z",
+   "title": "❌ somepics 已连续失败 31 小时"
+  },
+  {
+   "body": "<p>上游最新一条的发布时间：2026-10-24</p><p>这个源平时大约每 89 天更新一次，超过 60 天没有新内容就会报警</p><p>源地址：<a href=\"https://marco.org/rss\">https://marco.org/rss</a></p><p>常见原因：网站改版或搬家（workspaces 就是这样从 beehiiv 搬走的）、第三方 RSSHub 实例停止刷新（AnthropicNews 遇到过）、RSSHub 路由失效、作者确实停更了。确认是作者停更的话，在 config.yaml 里给 marco 加 <code>stale_days</code> 调大阈值，或设为 0 关闭检查。</p>",
+   "feed": "marco",
+   "id": "health:marco:stale:2026-12-31T00:13:10Z:1",
+   "kind": "stale",
+   "link": "https://marco.org/rss",
+   "time": "2026-12-31T00:13:10Z",
+   "title": "⚠️ marco 已 67 天没有新内容（第 2 次提醒）"
+  },
+  {
    "body": "<p>最后一次出现新条目：2026-11-09</p><p>上游最新一条的发布时间：2026-11-09</p><p>这个源平时大约每 2.1 天更新一次，超过 33 天没有新内容就会报警</p><p>源地址：<a href=\"https://apps.louplummer.lol/feed.atom\">https://apps.louplummer.lol/feed.atom</a></p><p>常见原因：网站改版或搬家（workspaces 就是这样从 beehiiv 搬走的）、第三方 RSSHub 实例停止刷新（AnthropicNews 遇到过）、RSSHub 路由失效、作者确实停更了。确认是作者停更的话，在 config.yaml 里给 appaddict 加 <code>stale_days</code> 调大阈值，或设为 0 关闭检查。</p>",
    "feed": "appaddict",
    "id": "health:appaddict:stale:2026-12-27T15:03:57Z:2",
@@ -135,13 +153,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "DaringFireball": {
-   "activity": "2026-12-30T17:22:49Z",
+   "activity": "2026-12-31T00:13:10Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-30T17:22:49Z",
+   "last_new": "2026-12-31T00:13:10Z",
    "new_times": [
+    "2026-12-31T00:13:10Z",
     "2026-12-30T17:22:49Z",
     "2026-12-30T04:45:03Z",
     "2026-12-29T23:59:50Z",
@@ -160,10 +179,12 @@
     "2026-12-18T00:00:17Z",
     "2026-12-17T20:57:19Z",
     "2026-12-17T01:40:31Z",
-    "2026-12-16T19:44:18Z",
-    "2026-12-16T04:55:21Z"
+    "2026-12-16T19:44:18Z"
    ],
    "seen": [
+    "e5449f7bb007",
+    "ba5fcea0be9c",
+    "a73d128ab7c8",
     "9f10342b0cb7",
     "c9405c534eba",
     "1d0b20dc2f70",
@@ -206,9 +227,6 @@
     "563bcbcac582",
     "985bc03f99ef",
     "5d524a77f8a0",
-    "0dfdada97f29",
-    "4dc1d6527b98",
-    "58d05686ce91",
     "efdcfdcf4703",
     "7fe2d818968e",
     "90716e653fdf"
@@ -353,13 +371,14 @@
    "since": "2026-11-06T11:40:55Z"
   },
   "cnbeta": {
-   "activity": "2026-12-30T17:22:49Z",
+   "activity": "2026-12-31T00:13:10Z",
    "fail_runs": 0,
    "fail_since": null,
    "incidents": {},
    "last_error": "",
-   "last_new": "2026-12-30T17:22:49Z",
+   "last_new": "2026-12-31T00:13:10Z",
    "new_times": [
+    "2026-12-31T00:13:10Z",
     "2026-12-30T17:22:49Z",
     "2026-12-30T04:45:03Z",
     "2026-12-29T23:59:50Z",
@@ -378,28 +397,29 @@
     "2026-12-26T10:45:03Z",
     "2026-12-26T00:43:48Z",
     "2026-12-25T19:07:09Z",
-    "2026-12-25T11:12:38Z",
-    "2026-12-24T23:19:13Z"
+    "2026-12-25T11:12:38Z"
    ],
    "seen": [
-    "ad0212945d81",
-    "fc1a5b5fc19d",
-    "adac7b004b7a",
-    "a8c285bd4313",
-    "286837284498",
-    "b7618c10b101",
-    "f8c0f177980a",
-    "f29448fde39a",
-    "193ae49fe427",
-    "57b97447f4ab",
-    "3fb385ee4e70",
-    "c52668df72d6",
-    "7f11bb3bfbba",
-    "d6baedc4c3c5",
-    "bb03f85c09aa",
-    "83ea2918a6b0",
-    "d2220223b8e7",
-    "668e53e612b8"
+    "4e721980a3bb",
+    "47a7310bc8a7",
+    "64ec7204e835",
+    "e7fdb0458bc3",
+    "d9f715f07c32",
+    "53be415d0075",
+    "a50f21b5ab0e",
+    "123f0c238bc7",
+    "6a69f581b3ef",
+    "19c79dd314ac",
+    "1b50fae723b7",
+    "4e34babe584e",
+    "5cc07f8841dd",
+    "5fe66edb5223",
+    "89ae71561524",
+    "6de02ddb9d68",
+    "abcb05c76fca",
+    "a147f0f8be4a",
+    "4b564ca57155",
+    "8113f10bdf08"
    ],
    "since": "2026-11-06T11:40:55Z"
   },
@@ -1080,8 +1100,8 @@
    "fail_since": null,
    "incidents": {
     "stale": {
-     "alerted": "2026-12-23T17:46:41Z",
-     "n": 1,
+     "alerted": "2026-12-31T00:13:10Z",
+     "n": 2,
      "since": "2026-10-24T15:44:28Z"
     }
    },
@@ -1216,9 +1236,15 @@
   },
   "somepics": {
    "activity": "2026-12-29T05:05:22Z",
-   "fail_runs": 4,
+   "fail_runs": 5,
    "fail_since": "2026-12-29T17:38:14Z",
-   "incidents": {},
+   "incidents": {
+    "failing": {
+     "alerted": "2026-12-31T00:13:10Z",
+     "n": 1,
+     "since": "2026-12-29T17:38:14Z"
+    }
+   },
    "last_error": "RemoteDisconnected: Remote end closed connection without response",
    "last_new": "2026-12-29T05:05:22Z",
    "new_times": [
